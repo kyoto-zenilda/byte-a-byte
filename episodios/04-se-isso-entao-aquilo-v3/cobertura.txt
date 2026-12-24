@@ -1,0 +1,11 @@
+Name                        Stmts   Miss  Cover
+-----------------------------------------------
+erro_ordem.py                  15      2    87%
+exercicio_nota.py              15      1    93%
+scripts/comum.py               24      0   100%
+scripts/gerar_cenas.py        175      1    99%
+scripts/gerar_legendas.py      67      6    91%
+scripts/renderizar.py          94      1    99%
+scripts/validar.py             91      1    99%
+-----------------------------------------------
+TOTAL                         481     12    98%

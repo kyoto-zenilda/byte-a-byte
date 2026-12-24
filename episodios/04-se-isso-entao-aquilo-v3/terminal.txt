@@ -1,0 +1,19 @@
+# ERRO: pergunta fraca primeiro
+$ python3 erro_ordem.py 9
+    if nota >= 5:
+        return "recuperação"
+    elif nota >= 7:
+        return "aprovado"
+nota 9 -> recuperação   <- ERRO: era para aprovar!
+# CORREÇÃO: pergunta forte primeiro
+$ python3 exercicio_nota.py 9 6 3 7
+    if nota >= 7:
+        return "aprovado"
+    elif nota >= 5:
+        return "recuperação"
+    else:
+        return "reprovado"
+nota 9 -> aprovado
+nota 6 -> recuperação
+nota 3 -> reprovado
+nota 7 -> aprovado

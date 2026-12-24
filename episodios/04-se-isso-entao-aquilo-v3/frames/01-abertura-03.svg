@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+<rect width="1920" height="1080" fill="#0f172a"/>
+<rect width="1920" height="15" fill="#2dd4bf"/>
+<text x="96" y="120" font-family="sans-serif" font-size="69" font-weight="bold" fill="#f1f5f9">Se isso, então aquilo</text>
+<text x="96" y="185" font-family="sans-serif" font-size="42" fill="#94a3b8">Como o programa toma decisões</text>
+<rect x="390" y="255" width="1140" height="152" rx="27" fill="#1e293b" stroke="#334155" stroke-width="4"/>
+<text x="960" y="331" text-anchor="middle" font-family="sans-serif" font-size="48" font-weight="bold" fill="#f1f5f9">Uma pergunta clara</text>
+<text x="960" y="379" text-anchor="middle" font-family="sans-serif" font-size="36" fill="#fbbf24">verdadeiro ou falso?</text>
+<rect x="390" y="431" width="1140" height="152" rx="27" fill="#1e293b" stroke="#334155" stroke-width="4"/>
+<text x="960" y="507" text-anchor="middle" font-family="sans-serif" font-size="48" font-weight="bold" fill="#f1f5f9">Um caminho</text>
+<text x="960" y="555" text-anchor="middle" font-family="sans-serif" font-size="36" fill="#fbbf24">se a resposta for sim</text>
+<rect x="390" y="607" width="1140" height="152" rx="27" fill="#1e293b" stroke="#2dd4bf" stroke-width="4"/>
+<text x="960" y="683" text-anchor="middle" font-family="sans-serif" font-size="48" font-weight="bold" fill="#f1f5f9">Outro caminho</text>
+<text x="960" y="731" text-anchor="middle" font-family="sans-serif" font-size="36" fill="#fbbf24">se a resposta for não</text>
+<text x="96" y="1015" font-family="sans-serif" font-size="33" fill="#94a3b8">Byte a Byte • Programação + IA  •  Episódio 4</text></svg>
