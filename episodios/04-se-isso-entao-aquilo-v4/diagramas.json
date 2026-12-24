@@ -1,0 +1,288 @@
+{
+  "01-abertura": {
+    "titulo": "Se isso, então aquilo",
+    "subtitulo": "Como o programa toma decisões",
+    "cards": [
+      {
+        "titulo": "Uma pergunta clara",
+        "texto": "verdadeiro ou falso?",
+        "cor": "#3776AB"
+      },
+      {
+        "titulo": "Se for sim",
+        "texto": "segue um caminho",
+        "cor": "#43A047"
+      },
+      {
+        "titulo": "Se for não",
+        "texto": "segue outro caminho",
+        "cor": "#E53935"
+      },
+      {
+        "titulo": "Você prevê",
+        "texto": "depois executa e confere",
+        "cor": "#FFC107"
+      }
+    ]
+  },
+  "02-condicao": {
+    "titulo": "Decisão começa com uma pergunta",
+    "subtitulo": "A condição só responde sim ou não",
+    "cards": [
+      {
+        "titulo": "A condição",
+        "texto": "uma pergunta testável",
+        "cor": "#3776AB"
+      },
+      {
+        "titulo": "Verdadeiro",
+        "texto": "o bloco do if roda",
+        "cor": "#43A047"
+      },
+      {
+        "titulo": "Falso",
+        "texto": "o bloco é pulado",
+        "cor": "#E53935"
+      },
+      {
+        "titulo": "Sem meio-termo",
+        "texto": "só True ou False",
+        "cor": "#FFC107"
+      }
+    ]
+  },
+  "03-if-else-idade": {
+    "titulo": "if / else com a idade",
+    "subtitulo": "Dois caminhos, um só é executado",
+    "cards": [
+      {
+        "titulo": "idade >= 18",
+        "texto": "a pergunta do if",
+        "cor": "#3776AB"
+      },
+      {
+        "titulo": "Maior de idade",
+        "texto": "pode entrar",
+        "cor": "#43A047"
+      },
+      {
+        "titulo": "Menor de idade",
+        "texto": "else: não pode",
+        "cor": "#E53935"
+      },
+      {
+        "titulo": "Um caminho só",
+        "texto": "nunca os dois juntos",
+        "cor": "#FFC107"
+      }
+    ]
+  },
+  "04-fronteira": {
+    "titulo": "O caso da fronteira",
+    "subtitulo": "O valor exato do limite decide",
+    "cards": [
+      {
+        "titulo": "idade == 18",
+        "texto": "bem na fronteira",
+        "cor": "#FFC107"
+      },
+      {
+        "titulo": "Com >=",
+        "texto": "18 entra no if",
+        "cor": "#43A047"
+      },
+      {
+        "titulo": "Com >",
+        "texto": "18 cai no else",
+        "cor": "#E53935"
+      },
+      {
+        "titulo": "Teste a fronteira",
+        "texto": "antes de confiar",
+        "cor": "#3776AB"
+      }
+    ]
+  },
+  "05-elif-nota": {
+    "titulo": "elif: a escadinha",
+    "subtitulo": "Várias perguntas em ordem",
+    "cards": [
+      {
+        "titulo": "nota >= 7",
+        "texto": "primeira pergunta",
+        "cor": "#3776AB"
+      },
+      {
+        "titulo": "Aprovado",
+        "texto": "para na primeira sim",
+        "cor": "#43A047"
+      },
+      {
+        "titulo": "nota >= 5",
+        "texto": "elif: recuperação",
+        "cor": "#FFC107"
+      },
+      {
+        "titulo": "Senão",
+        "texto": "else: reprovado",
+        "cor": "#E53935"
+      }
+    ]
+  },
+  "06-ordem": {
+    "titulo": "A ordem faz parte da lógica",
+    "subtitulo": "Pergunta errada primeiro quebra tudo",
+    "cards": [
+      {
+        "titulo": "Ordem das perguntas",
+        "texto": "do maior para o menor",
+        "cor": "#3776AB"
+      },
+      {
+        "titulo": "nota >= 7 primeiro",
+        "texto": "aprovado aparece",
+        "cor": "#43A047"
+      },
+      {
+        "titulo": "nota >= 5 primeiro",
+        "texto": "engole o aprovado",
+        "cor": "#E53935"
+      },
+      {
+        "titulo": "Fronteira manda",
+        "texto": "quem vem antes decide",
+        "cor": "#FFC107"
+      }
+    ]
+  },
+  "07-indentacao": {
+    "titulo": "Indentação é significado",
+    "subtitulo": "O recuo diz o que está dentro",
+    "cards": [
+      {
+        "titulo": "Bloco do if",
+        "texto": "linhas recuadas",
+        "cor": "#3776AB"
+      },
+      {
+        "titulo": "Dentro do bloco",
+        "texto": "roda só se for sim",
+        "cor": "#43A047"
+      },
+      {
+        "titulo": "Fora do bloco",
+        "texto": "roda sempre",
+        "cor": "#E53935"
+      },
+      {
+        "titulo": "Recuo consistente",
+        "texto": "4 espaços, sem misturar",
+        "cor": "#FFC107"
+      }
+    ]
+  },
+  "08-and-or-not": {
+    "titulo": "and, or, not",
+    "subtitulo": "Combinando perguntas",
+    "cards": [
+      {
+        "titulo": "and",
+        "texto": "as duas precisam ser sim",
+        "cor": "#3776AB"
+      },
+      {
+        "titulo": "or",
+        "texto": "basta uma ser sim",
+        "cor": "#43A047"
+      },
+      {
+        "titulo": "not",
+        "texto": "inverte a resposta",
+        "cor": "#E53935"
+      },
+      {
+        "titulo": "Parênteses",
+        "texto": "deixam a ordem clara",
+        "cor": "#FFC107"
+      }
+    ]
+  },
+  "09-shell": {
+    "titulo": "A mesma ideia no Shell",
+    "subtitulo": "if também decide no terminal",
+    "cards": [
+      {
+        "titulo": "if no Shell",
+        "texto": "pergunta ao sistema",
+        "cor": "#3776AB"
+      },
+      {
+        "titulo": "Comando deu certo",
+        "texto": "segue o caminho sim",
+        "cor": "#43A047"
+      },
+      {
+        "titulo": "Comando falhou",
+        "texto": "caminho do else",
+        "cor": "#E53935"
+      },
+      {
+        "titulo": "Código de saída",
+        "texto": "0 é sim, resto é não",
+        "cor": "#FFC107"
+      }
+    ]
+  },
+  "10-bilheteria": {
+    "titulo": "Bilheteria: juntando tudo",
+    "subtitulo": "Idade, estudante e preço",
+    "cards": [
+      {
+        "titulo": "As perguntas",
+        "texto": "idade e estudante?",
+        "cor": "#3776AB"
+      },
+      {
+        "titulo": "Meia-entrada",
+        "texto": "se alguma for sim",
+        "cor": "#43A047"
+      },
+      {
+        "titulo": "Inteira",
+        "texto": "se nenhuma for sim",
+        "cor": "#E53935"
+      },
+      {
+        "titulo": "Fronteira",
+        "texto": "12 anos paga meia?",
+        "cor": "#FFC107"
+      }
+    ]
+  },
+  "12-recapitulacao": {
+    "titulo": "Recapitulando",
+    "subtitulo": "Decisão é pergunta com caminhos",
+    "cards": [
+      {
+        "titulo": "if / elif / else",
+        "texto": "perguntas em ordem",
+        "cor": "#3776AB"
+      },
+      {
+        "titulo": "Fronteira testada",
+        "texto": "o limite exato importa",
+        "cor": "#43A047"
+      },
+      {
+        "titulo": "Erro comum",
+        "texto": "ordem e indentação",
+        "cor": "#E53935"
+      },
+      {
+        "titulo": "Próximo passo",
+        "texto": "pratique com a nota",
+        "cor": "#FFC107"
+      }
+    ]
+  }
+}

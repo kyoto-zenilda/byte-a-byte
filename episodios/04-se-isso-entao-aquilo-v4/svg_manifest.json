@@ -1,0 +1,854 @@
+{
+  "etapa": 3,
+  "cenas_svg": [
+    "01-abertura",
+    "02-condicao",
+    "03-if-else-idade",
+    "04-fronteira",
+    "05-elif-nota",
+    "06-ordem",
+    "07-indentacao",
+    "08-and-or-not",
+    "09-shell",
+    "10-bilheteria",
+    "12-recapitulacao"
+  ],
+  "frames": 44,
+  "max_caixas_encontradas": 4,
+  "paleta_validada": true,
+  "paleta": [
+    "#0F1115",
+    "#232834",
+    "#181C24",
+    "#3776AB",
+    "#FFC107",
+    "#43A047",
+    "#E53935"
+  ],
+  "progressivo": "etapa k: cards>k opacity 0.35 + tracejado; frame0 nunca final",
+  "render": "cairosvg (equivalente declarado, rsvg-convert ausente) via motor-v4 render_svg.py template travado + medicao largura TTF",
+  "comando": "motor-v4/.venv-tools/bin/python semana0-ep4-v4/scripts/gerar_diagramas.py",
+  "exit_code": 0,
+  "arquivos": [
+    {
+      "cena": "01-abertura",
+      "etapa": 1,
+      "svg": "frames/01-abertura-etapa01.svg",
+      "png": "frames/01-abertura-etapa01.png",
+      "sha256_svg": "4d716bb85eeef5f5891aa182ae661582c8449a42af9bda2f8765e94e068ba161",
+      "sha256_png": "4deafb9b22ccd4bad7e541c12f8f81e579dd0b89809f4a12d582a86f839bd6c2"
+    },
+    {
+      "cena": "01-abertura",
+      "etapa": 2,
+      "svg": "frames/01-abertura-etapa02.svg",
+      "png": "frames/01-abertura-etapa02.png",
+      "sha256_svg": "7ae9d895e459f2306aa84709450bd7ad009956c019f65b78a15a05338d6b4e9a",
+      "sha256_png": "c922d3216e9c3e98bd5e5542a344b44bcca784d7b80df8af007e031f96c27c36"
+    },
+    {
+      "cena": "01-abertura",
+      "etapa": 3,
+      "svg": "frames/01-abertura-etapa03.svg",
+      "png": "frames/01-abertura-etapa03.png",
+      "sha256_svg": "c050f60c4ac9a4a6f0095d2f0d579766fd589ee69fd94a57d2bc2b612db7c626",
+      "sha256_png": "d1cd8b26d5b688c5f02691cd9ff9012bd2ff88df074f8cdca8b1e4a9bc01ff47"
+    },
+    {
+      "cena": "01-abertura",
+      "etapa": 4,
+      "svg": "frames/01-abertura-etapa04.svg",
+      "png": "frames/01-abertura-etapa04.png",
+      "sha256_svg": "c5310b5c8d1f7ceb2822a8b1363ae1f70f0005926564686cfa28287329ec32d1",
+      "sha256_png": "a5cacf74510414e68e1c3bc601637322edda498f0a5efd085520f7413c839d7b"
+    },
+    {
+      "cena": "02-condicao",
+      "etapa": 1,
+      "svg": "frames/02-condicao-etapa01.svg",
+      "png": "frames/02-condicao-etapa01.png",
+      "sha256_svg": "2d3065514c2974d719d4b845b35e7855beeccfea1712beecadade3c0dccde45b",
+      "sha256_png": "4d41523248c9555ed95304bbb3f381a18f898a263c56cc1ecb03eae751402508"
+    },
+    {
+      "cena": "02-condicao",
+      "etapa": 2,
+      "svg": "frames/02-condicao-etapa02.svg",
+      "png": "frames/02-condicao-etapa02.png",
+      "sha256_svg": "96e52b5c64bf079fa7f83912d3798057e1e41aa333c96c655acaa218fae86348",
+      "sha256_png": "33ced01ba34db5911355fb08ea2e78d1703d16d657ddedbfdd1d9f22bea0ef44"
+    },
+    {
+      "cena": "02-condicao",
+      "etapa": 3,
+      "svg": "frames/02-condicao-etapa03.svg",
+      "png": "frames/02-condicao-etapa03.png",
+      "sha256_svg": "5d433c5b040a263cbcccbc5d8da89027bd140b4d276d871082ce789b727b70a2",
+      "sha256_png": "e056856c7cad2e2394ca11a80ca7d8e7ccfd99c546978404126cfc497a7c9a77"
+    },
+    {
+      "cena": "02-condicao",
+      "etapa": 4,
+      "svg": "frames/02-condicao-etapa04.svg",
+      "png": "frames/02-condicao-etapa04.png",
+      "sha256_svg": "9c062bd1beefff0ece6b05e8c472e615938010bb9e92ad395120010cee90290b",
+      "sha256_png": "99405c5984322dc1a76e09fad966b9cedf517f5b3c531eca13ed715771ebae27"
+    },
+    {
+      "cena": "03-if-else-idade",
+      "etapa": 1,
+      "svg": "frames/03-if-else-idade-etapa01.svg",
+      "png": "frames/03-if-else-idade-etapa01.png",
+      "sha256_svg": "bf2e92f9f484beb0d0fc64a33505396cbad5b12bddf9e85c5ba058aaaa92c993",
+      "sha256_png": "cdfc1345cb2e6a25e133109d848d89633bc9bf22109e2c1ef000830ba13d9238"
+    },
+    {
+      "cena": "03-if-else-idade",
+      "etapa": 2,
+      "svg": "frames/03-if-else-idade-etapa02.svg",
+      "png": "frames/03-if-else-idade-etapa02.png",
+      "sha256_svg": "b71e93474623cddf06299f7f51d69fcbf3ed42707894b8a6fb6d00be79b1a133",
+      "sha256_png": "35ce31a85ac2ebcd59f9688c9bb0b0db0a87fa3f9257e360d8242a969bf1a9c0"
+    },
+    {
+      "cena": "03-if-else-idade",
+      "etapa": 3,
+      "svg": "frames/03-if-else-idade-etapa03.svg",
+      "png": "frames/03-if-else-idade-etapa03.png",
+      "sha256_svg": "cf1c16d3c6e03064e0563dc66ca76b4db76a8c2af2961ddb0650df21b34de1e9",
+      "sha256_png": "320a23529c4d8d0a6b9dc2abf44a82a361403310cbb1b74d21b5d781c0df8f37"
+    },
+    {
+      "cena": "03-if-else-idade",
+      "etapa": 4,
+      "svg": "frames/03-if-else-idade-etapa04.svg",
+      "png": "frames/03-if-else-idade-etapa04.png",
+      "sha256_svg": "18b69a5e9996668e28f8049c3eb2f49fb93d56ec836e344c7ce480755045c8ed",
+      "sha256_png": "bcb5d7bd1c48498a63b7dd053f3ea0e1cc5691e6eb5f3b6432affce87233805f"
+    },
+    {
+      "cena": "04-fronteira",
+      "etapa": 1,
+      "svg": "frames/04-fronteira-etapa01.svg",
+      "png": "frames/04-fronteira-etapa01.png",
+      "sha256_svg": "7a372611ff58d56a08fdab2f18b45475abdcfd98b60fa12e829235a5784e7028",
+      "sha256_png": "640168237890a426e506ea4a11d32f09cff2784f203467be2935009d08eca283"
+    },
+    {
+      "cena": "04-fronteira",
+      "etapa": 2,
+      "svg": "frames/04-fronteira-etapa02.svg",
+      "png": "frames/04-fronteira-etapa02.png",
+      "sha256_svg": "799744d343b888dfdcda99afb3c5256308d86c437a2a348e65c33ddc92befcda",
+      "sha256_png": "2e504753ade68dd44a1c18209ac18ad9cf8efa87edc81721f2c463800df398aa"
+    },
+    {
+      "cena": "04-fronteira",
+      "etapa": 3,
+      "svg": "frames/04-fronteira-etapa03.svg",
+      "png": "frames/04-fronteira-etapa03.png",
+      "sha256_svg": "24e65d32485474df95aeac098a26fbbdec4fce08896348b6f945046338aac405",
+      "sha256_png": "3ec77a985eae288bd7d869ef14d1b2171936809487d1b60692675d6b94f71e80"
+    },
+    {
+      "cena": "04-fronteira",
+      "etapa": 4,
+      "svg": "frames/04-fronteira-etapa04.svg",
+      "png": "frames/04-fronteira-etapa04.png",
+      "sha256_svg": "4be701db74f81bb0c7a12a413c9a73cf7e544e50760074acea256b1f6ae387e3",
+      "sha256_png": "95ea135200bd84fc75340a5ef79acd30a5385da900a35d26e6f377c98d1ce326"
+    },
+    {
+      "cena": "05-elif-nota",
+      "etapa": 1,
+      "svg": "frames/05-elif-nota-etapa01.svg",
+      "png": "frames/05-elif-nota-etapa01.png",
+      "sha256_svg": "a408e95dc31982da6e6b9d90287def8c4119807aadfbb9f8cc61bf41c391aa5c",
+      "sha256_png": "6857f5a5c9d58280fbcdb856c6937bff5321beaaffdd2ab5718adc030bd1b8e1"
+    },
+    {
+      "cena": "05-elif-nota",
+      "etapa": 2,
+      "svg": "frames/05-elif-nota-etapa02.svg",
+      "png": "frames/05-elif-nota-etapa02.png",
+      "sha256_svg": "ad47a4685945ebebc53c4c783ea8d1a80602518d8ba8e84cbd3b13dcf47c6f03",
+      "sha256_png": "d586f7da0ba256967125a1ddef8524c76cc652a82bbb3ee2926a52ed56fe7c4e"
+    },
+    {
+      "cena": "05-elif-nota",
+      "etapa": 3,
+      "svg": "frames/05-elif-nota-etapa03.svg",
+      "png": "frames/05-elif-nota-etapa03.png",
+      "sha256_svg": "0de9d23018e65fa95062753c5646149ec3065d93e2d5e29e41d999f65ae8e967",
+      "sha256_png": "62edd0fd5057a92bd0bcf30c2895bd0462f0bc8cf5d5284f7ebe026813b74761"
+    },
+    {
+      "cena": "05-elif-nota",
+      "etapa": 4,
+      "svg": "frames/05-elif-nota-etapa04.svg",
+      "png": "frames/05-elif-nota-etapa04.png",
+      "sha256_svg": "e32fe94d1bcb51e05c38fe378679cb1bc2f106125360b39ac6691c8eade2f3ae",
+      "sha256_png": "bb470d35e20057237632b024b102b2a48d12b3bcd51a1b68fb400ebd0371903c"
+    },
+    {
+      "cena": "06-ordem",
+      "etapa": 1,
+      "svg": "frames/06-ordem-etapa01.svg",
+      "png": "frames/06-ordem-etapa01.png",
+      "sha256_svg": "744e34964f49fab00101d3bb297727703817f1bba6a040d974dc56da06a943b2",
+      "sha256_png": "d92a10a96cb8fd4037606323f55bab5df9847ecef62d5658a118954c07383a8b"
+    },
+    {
+      "cena": "06-ordem",
+      "etapa": 2,
+      "svg": "frames/06-ordem-etapa02.svg",
+      "png": "frames/06-ordem-etapa02.png",
+      "sha256_svg": "6908d56fb1e048831356e7703ce92553740fed6192a0989fe0da21a2731f4798",
+      "sha256_png": "f8f012ba751ec7d65580bca8572dc3a1364602c40b96c727c451e7b7f81b0113"
+    },
+    {
+      "cena": "06-ordem",
+      "etapa": 3,
+      "svg": "frames/06-ordem-etapa03.svg",
+      "png": "frames/06-ordem-etapa03.png",
+      "sha256_svg": "f2b01bd613f4f001872cf5957f6b6c9376a40d5fc41b16b3d518bd7c43bffe97",
+      "sha256_png": "6c8bdc46701c60dd8626994a35c065559e3c86f05e31d1b2bb5754593ddff2e0"
+    },
+    {
+      "cena": "06-ordem",
+      "etapa": 4,
+      "svg": "frames/06-ordem-etapa04.svg",
+      "png": "frames/06-ordem-etapa04.png",
+      "sha256_svg": "afb856e948c749b5064ba023aed4dbddb6a3c1fca2e85cc4c701f95c2c04d70a",
+      "sha256_png": "0ecf386c3a2c5c176913492f2c9e96f09cdd7a185b35213877ef2ae51b439849"
+    },
+    {
+      "cena": "07-indentacao",
+      "etapa": 1,
+      "svg": "frames/07-indentacao-etapa01.svg",
+      "png": "frames/07-indentacao-etapa01.png",
+      "sha256_svg": "8b699f6f8e325cc9d3c03a842004c6dac1412c00b9720acf22db7b5b51adc138",
+      "sha256_png": "fd4e5145cc1c885545e2a4c639bd2a1d40cf9744ffce5cc8f406369d1440159e"
+    },
+    {
+      "cena": "07-indentacao",
+      "etapa": 2,
+      "svg": "frames/07-indentacao-etapa02.svg",
+      "png": "frames/07-indentacao-etapa02.png",
+      "sha256_svg": "b10aca158fbd4298e8d11cda7597b55b831226e91eafa8bc6c6c96a4c79ea35d",
+      "sha256_png": "e9f6d58cf45f724d1f1f2b76bedf6343a3c20a7e11c78d28d58673a5bc992dc0"
+    },
+    {
+      "cena": "07-indentacao",
+      "etapa": 3,
+      "svg": "frames/07-indentacao-etapa03.svg",
+      "png": "frames/07-indentacao-etapa03.png",
+      "sha256_svg": "5313600551921ff01d7290a5aaca707a74b0f585cb5ec5ec8ecb02d80f0da91e",
+      "sha256_png": "1c30e5830ef5bdef5cd421c3548481e0f5bb4b5615e9e982d102a6632c1ff918"
+    },
+    {
+      "cena": "07-indentacao",
+      "etapa": 4,
+      "svg": "frames/07-indentacao-etapa04.svg",
+      "png": "frames/07-indentacao-etapa04.png",
+      "sha256_svg": "598f9dea28fdb201827f892362f7e4dc17f875204be719bb1a81f955bd01182e",
+      "sha256_png": "83a61f898bb93ef3af4d017974049b68d232e64f89163f5e4e0f5ce847f733fb"
+    },
+    {
+      "cena": "08-and-or-not",
+      "etapa": 1,
+      "svg": "frames/08-and-or-not-etapa01.svg",
+      "png": "frames/08-and-or-not-etapa01.png",
+      "sha256_svg": "41f2a55ad75dcb676b60f9588f3383cf1bcd34f1c3d0c7d1f7cb248f1d85b530",
+      "sha256_png": "4551b325b66bf266f33855274c561d292c1331ff088f7f9047ae1b9cee09d480"
+    },
+    {
+      "cena": "08-and-or-not",
+      "etapa": 2,
+      "svg": "frames/08-and-or-not-etapa02.svg",
+      "png": "frames/08-and-or-not-etapa02.png",
+      "sha256_svg": "8f29a44dff8662dcb06d7132df205e919a04a7b0e3f6d7ab5e3a5cbfb8bdd855",
+      "sha256_png": "f7a0ede9c37b2e6555e3ab93aeef302d2cbbeee34046b5efd559789d088c2382"
+    },
+    {
+      "cena": "08-and-or-not",
+      "etapa": 3,
+      "svg": "frames/08-and-or-not-etapa03.svg",
+      "png": "frames/08-and-or-not-etapa03.png",
+      "sha256_svg": "323346bfa4fe9aa7ffcc73e93655557c41145410370c464848e5280dee40a290",
+      "sha256_png": "06202ff0fd27832f8bacef2666138943fbd0da13b1966eaf7a213b670a5ef35c"
+    },
+    {
+      "cena": "08-and-or-not",
+      "etapa": 4,
+      "svg": "frames/08-and-or-not-etapa04.svg",
+      "png": "frames/08-and-or-not-etapa04.png",
+      "sha256_svg": "30f8fef4576437ae57018660116043b6320188aa792d77a11db5899e3fc09a00",
+      "sha256_png": "9d208e91fbae08cc8d1400be48b733e5da3601300a63a86f691920e78e363d59"
+    },
+    {
+      "cena": "09-shell",
+      "etapa": 1,
+      "svg": "frames/09-shell-etapa01.svg",
+      "png": "frames/09-shell-etapa01.png",
+      "sha256_svg": "42a78ab190d2f998a5088490e18b75ff584d0040748f0e0b125b2d6b786b848f",
+      "sha256_png": "ba0f8ce89e13fdbe918e1aad5bc39a049121191304d9c42e57fec2506f7847e6"
+    },
+    {
+      "cena": "09-shell",
+      "etapa": 2,
+      "svg": "frames/09-shell-etapa02.svg",
+      "png": "frames/09-shell-etapa02.png",
+      "sha256_svg": "1ea37030e3a5a34ff6c925bd6f7a5ee8bdbf7ecd2047a3cf581ddf0a3cf7b24d",
+      "sha256_png": "ce9d9b38140a2fd45dc1385912ecebb1305648103a01ef3820159b125b83c694"
+    },
+    {
+      "cena": "09-shell",
+      "etapa": 3,
+      "svg": "frames/09-shell-etapa03.svg",
+      "png": "frames/09-shell-etapa03.png",
+      "sha256_svg": "c580373924fbb9cb4238b5ae69e387ac406dd1adb9cdc40dd4d16e675e87dea2",
+      "sha256_png": "a25ae615edb2142991003b319c0c0963ce029beb809da6eb40a376b387722eb1"
+    },
+    {
+      "cena": "09-shell",
+      "etapa": 4,
+      "svg": "frames/09-shell-etapa04.svg",
+      "png": "frames/09-shell-etapa04.png",
+      "sha256_svg": "74a16805a54d77273da979206a8c8b000e1f329987fc4dca4ebc9a58496cd530",
+      "sha256_png": "8fd3eeb76f66bc0770f005a26b2503a7c55cb3887056b6820213511b9019d64b"
+    },
+    {
+      "cena": "10-bilheteria",
+      "etapa": 1,
+      "svg": "frames/10-bilheteria-etapa01.svg",
+      "png": "frames/10-bilheteria-etapa01.png",
+      "sha256_svg": "14ae15f2f1a1ba1a68159aa43d909b375085cfaab05de603d8f7d95dd4c726ef",
+      "sha256_png": "667e3ccf7f3230fd9219df8774bd49c133f95cec32cf39d298c9c4383d3793d7"
+    },
+    {
+      "cena": "10-bilheteria",
+      "etapa": 2,
+      "svg": "frames/10-bilheteria-etapa02.svg",
+      "png": "frames/10-bilheteria-etapa02.png",
+      "sha256_svg": "b1c8a5f5b2a4d163f6970ee202cd27accba4be88e652c67b4ae6eb3f1354fc2b",
+      "sha256_png": "3b4565a214eb92ce6875f0e0dbb7be7edb3319c1246ceea7973fd76e60eda64a"
+    },
+    {
+      "cena": "10-bilheteria",
+      "etapa": 3,
+      "svg": "frames/10-bilheteria-etapa03.svg",
+      "png": "frames/10-bilheteria-etapa03.png",
+      "sha256_svg": "55a57f6140e5084af45b85885056c4243922ae98195e9a5eced67a66bc0b630b",
+      "sha256_png": "a16cfeb1f199dfe0d680519725ccf57d5ee5eb2da609c9cf0ddce8c744b4129f"
+    },
+    {
+      "cena": "10-bilheteria",
+      "etapa": 4,
+      "svg": "frames/10-bilheteria-etapa04.svg",
+      "png": "frames/10-bilheteria-etapa04.png",
+      "sha256_svg": "3ec950b22068091aecf76e999266b535ee163eede7c2810708f52b522b9277fa",
+      "sha256_png": "adcd494c3500023c0b92c3a57b417b9efc2706d57f433b24a1e2bbdbf4ef7ee9"
+    },
+    {
+      "cena": "12-recapitulacao",
+      "etapa": 1,
+      "svg": "frames/12-recapitulacao-etapa01.svg",
+      "png": "frames/12-recapitulacao-etapa01.png",
+      "sha256_svg": "a3e104342e70babc52f1919e9a302e389a72f2494a330ab462ebd6317e3da908",
+      "sha256_png": "ff7d669b3a52c05e8450007dc43251996cff4e0890c8a2cec7f0d30a9c84d202"
+    },
+    {
+      "cena": "12-recapitulacao",
+      "etapa": 2,
+      "svg": "frames/12-recapitulacao-etapa02.svg",
+      "png": "frames/12-recapitulacao-etapa02.png",
+      "sha256_svg": "e9675ad025489721e4f7deee0305c7e259d0f2992e41f03fe2f278a396ef4233",
+      "sha256_png": "7ce86dce3e7606dfadfb8dd1f4985472a3c07cc8673e0d8402101277973460d2"
+    },
+    {
+      "cena": "12-recapitulacao",
+      "etapa": 3,
+      "svg": "frames/12-recapitulacao-etapa03.svg",
+      "png": "frames/12-recapitulacao-etapa03.png",
+      "sha256_svg": "4bc652879b95f461997c087813525193dc4cb8aaf3bbcbc82f729e23b6e35b8f",
+      "sha256_png": "f55af26d3e7866addf1169e7ecd45b9169633699c5468b625425e32b28bdb179"
+    },
+    {
+      "cena": "12-recapitulacao",
+      "etapa": 4,
+      "svg": "frames/12-recapitulacao-etapa04.svg",
+      "png": "frames/12-recapitulacao-etapa04.png",
+      "sha256_svg": "df1ef1f8dba94cdd8ce2fc16e2eb6c2be6d1836a7580187c39e2728067cd5133",
+      "sha256_png": "b5cdd197677102d0580d77880b933a31eae17087d7c0443f3c2e87bc001f53a6"
+    }
+  ],
+  "medidas_texto": {
+    "01-abertura": {
+      "titulo": {
+        "largura_px": 746.5,
+        "limite_px": 1680
+      },
+      "subtitulo": {
+        "largura_px": 664.8,
+        "limite_px": 1680
+      },
+      "cards[0].titulo": {
+        "largura_px": 459.4,
+        "limite_px": 740
+      },
+      "cards[0].texto": {
+        "largura_px": 387.8,
+        "limite_px": 740
+      },
+      "cards[1].titulo": {
+        "largura_px": 231.5,
+        "limite_px": 740
+      },
+      "cards[1].texto": {
+        "largura_px": 363.2,
+        "limite_px": 740
+      },
+      "cards[2].titulo": {
+        "largura_px": 235.5,
+        "limite_px": 740
+      },
+      "cards[2].texto": {
+        "largura_px": 403.2,
+        "limite_px": 740
+      },
+      "cards[3].titulo": {
+        "largura_px": 259.8,
+        "limite_px": 740
+      },
+      "cards[3].texto": {
+        "largura_px": 481.2,
+        "limite_px": 740
+      }
+    },
+    "02-condicao": {
+      "titulo": {
+        "largura_px": 1300.9,
+        "limite_px": 1680
+      },
+      "subtitulo": {
+        "largura_px": 710.4,
+        "limite_px": 1680
+      },
+      "cards[0].titulo": {
+        "largura_px": 252.3,
+        "limite_px": 740
+      },
+      "cards[0].texto": {
+        "largura_px": 434.8,
+        "limite_px": 740
+      },
+      "cards[1].titulo": {
+        "largura_px": 253.4,
+        "limite_px": 740
+      },
+      "cards[1].texto": {
+        "largura_px": 331.2,
+        "limite_px": 740
+      },
+      "cards[2].titulo": {
+        "largura_px": 119.5,
+        "limite_px": 740
+      },
+      "cards[2].texto": {
+        "largura_px": 314.4,
+        "limite_px": 740
+      },
+      "cards[3].titulo": {
+        "largura_px": 385.8,
+        "limite_px": 740
+      },
+      "cards[3].texto": {
+        "largura_px": 311.8,
+        "limite_px": 740
+      }
+    },
+    "03-if-else-idade": {
+      "titulo": {
+        "largura_px": 727.9,
+        "limite_px": 1680
+      },
+      "subtitulo": {
+        "largura_px": 700.6,
+        "limite_px": 1680
+      },
+      "cards[0].titulo": {
+        "largura_px": 292.5,
+        "limite_px": 740
+      },
+      "cards[0].texto": {
+        "largura_px": 304.4,
+        "limite_px": 740
+      },
+      "cards[1].titulo": {
+        "largura_px": 342.1,
+        "limite_px": 740
+      },
+      "cards[1].texto": {
+        "largura_px": 223.8,
+        "limite_px": 740
+      },
+      "cards[2].titulo": {
+        "largura_px": 358.6,
+        "limite_px": 740
+      },
+      "cards[2].texto": {
+        "largura_px": 279.6,
+        "limite_px": 740
+      },
+      "cards[3].titulo": {
+        "largura_px": 357.4,
+        "limite_px": 740
+      },
+      "cards[3].texto": {
+        "largura_px": 390.1,
+        "limite_px": 740
+      }
+    },
+    "04-fronteira": {
+      "titulo": {
+        "largura_px": 691.3,
+        "limite_px": 1680
+      },
+      "subtitulo": {
+        "largura_px": 603.8,
+        "limite_px": 1680
+      },
+      "cards[0].titulo": {
+        "largura_px": 292.5,
+        "limite_px": 740
+      },
+      "cards[0].texto": {
+        "largura_px": 320.1,
+        "limite_px": 740
+      },
+      "cards[1].titulo": {
+        "largura_px": 196.8,
+        "limite_px": 740
+      },
+      "cards[1].texto": {
+        "largura_px": 257.1,
+        "limite_px": 740
+      },
+      "cards[2].titulo": {
+        "largura_px": 158.2,
+        "limite_px": 740
+      },
+      "cards[2].texto": {
+        "largura_px": 263.8,
+        "limite_px": 740
+      },
+      "cards[3].titulo": {
+        "largura_px": 382.8,
+        "limite_px": 740
+      },
+      "cards[3].texto": {
+        "largura_px": 308.2,
+        "limite_px": 740
+      }
+    },
+    "05-elif-nota": {
+      "titulo": {
+        "largura_px": 590.4,
+        "limite_px": 1680
+      },
+      "subtitulo": {
+        "largura_px": 560.0,
+        "limite_px": 1680
+      },
+      "cards[0].titulo": {
+        "largura_px": 239.1,
+        "limite_px": 740
+      },
+      "cards[0].texto": {
+        "largura_px": 345.8,
+        "limite_px": 740
+      },
+      "cards[1].titulo": {
+        "largura_px": 220.5,
+        "limite_px": 740
+      },
+      "cards[1].texto": {
+        "largura_px": 397.5,
+        "limite_px": 740
+      },
+      "cards[2].titulo": {
+        "largura_px": 239.1,
+        "limite_px": 740
+      },
+      "cards[2].texto": {
+        "largura_px": 320.6,
+        "limite_px": 740
+      },
+      "cards[3].titulo": {
+        "largura_px": 143.0,
+        "limite_px": 740
+      },
+      "cards[3].texto": {
+        "largura_px": 297.1,
+        "limite_px": 740
+      }
+    },
+    "06-ordem": {
+      "titulo": {
+        "largura_px": 1000.0,
+        "limite_px": 1680
+      },
+      "subtitulo": {
+        "largura_px": 765.4,
+        "limite_px": 1680
+      },
+      "cards[0].titulo": {
+        "largura_px": 502.1,
+        "limite_px": 740
+      },
+      "cards[0].texto": {
+        "largura_px": 438.3,
+        "limite_px": 740
+      },
+      "cards[1].titulo": {
+        "largura_px": 447.6,
+        "limite_px": 740
+      },
+      "cards[1].texto": {
+        "largura_px": 345.5,
+        "limite_px": 740
+      },
+      "cards[2].titulo": {
+        "largura_px": 447.6,
+        "limite_px": 740
+      },
+      "cards[2].texto": {
+        "largura_px": 355.6,
+        "limite_px": 740
+      },
+      "cards[3].titulo": {
+        "largura_px": 383.0,
+        "limite_px": 740
+      },
+      "cards[3].texto": {
+        "largura_px": 459.6,
+        "limite_px": 740
+      }
+    },
+    "07-indentacao": {
+      "titulo": {
+        "largura_px": 880.3,
+        "limite_px": 1680
+      },
+      "subtitulo": {
+        "largura_px": 595.6,
+        "limite_px": 1680
+      },
+      "cards[0].titulo": {
+        "largura_px": 241.5,
+        "limite_px": 740
+      },
+      "cards[0].texto": {
+        "largura_px": 298.9,
+        "limite_px": 740
+      },
+      "cards[1].titulo": {
+        "largura_px": 368.1,
+        "limite_px": 740
+      },
+      "cards[1].texto": {
+        "largura_px": 340.4,
+        "limite_px": 740
+      },
+      "cards[2].titulo": {
+        "largura_px": 311.8,
+        "limite_px": 740
+      },
+      "cards[2].texto": {
+        "largura_px": 241.7,
+        "limite_px": 740
+      },
+      "cards[3].titulo": {
+        "largura_px": 422.6,
+        "limite_px": 740
+      },
+      "cards[3].texto": {
+        "largura_px": 468.1,
+        "limite_px": 740
+      }
+    },
+    "08-and-or-not": {
+      "titulo": {
+        "largura_px": 418.6,
+        "limite_px": 1680
+      },
+      "subtitulo": {
+        "largura_px": 469.2,
+        "limite_px": 1680
+      },
+      "cards[0].titulo": {
+        "largura_px": 86.5,
+        "limite_px": 740
+      },
+      "cards[0].texto": {
+        "largura_px": 483.5,
+        "limite_px": 740
+      },
+      "cards[1].titulo": {
+        "largura_px": 47.1,
+        "limite_px": 740
+      },
+      "cards[1].texto": {
+        "largura_px": 352.2,
+        "limite_px": 740
+      },
+      "cards[2].titulo": {
+        "largura_px": 75.3,
+        "limite_px": 740
+      },
+      "cards[2].texto": {
+        "largura_px": 346.0,
+        "limite_px": 740
+      },
+      "cards[3].titulo": {
+        "largura_px": 254.9,
+        "limite_px": 740
+      },
+      "cards[3].texto": {
+        "largura_px": 417.4,
+        "limite_px": 740
+      }
+    },
+    "09-shell": {
+      "titulo": {
+        "largura_px": 846.5,
+        "limite_px": 1680
+      },
+      "subtitulo": {
+        "largura_px": 594.9,
+        "limite_px": 1680
+      },
+      "cards[0].titulo": {
+        "largura_px": 227.7,
+        "limite_px": 740
+      },
+      "cards[0].texto": {
+        "largura_px": 393.0,
+        "limite_px": 740
+      },
+      "cards[1].titulo": {
+        "largura_px": 454.3,
+        "limite_px": 740
+      },
+      "cards[1].texto": {
+        "largura_px": 404.8,
+        "limite_px": 740
+      },
+      "cards[2].titulo": {
+        "largura_px": 378.0,
+        "limite_px": 740
+      },
+      "cards[2].texto": {
+        "largura_px": 311.8,
+        "limite_px": 740
+      },
+      "cards[3].titulo": {
+        "largura_px": 368.7,
+        "limite_px": 740
+      },
+      "cards[3].texto": {
+        "largura_px": 378.3,
+        "limite_px": 740
+      }
+    },
+    "10-bilheteria": {
+      "titulo": {
+        "largura_px": 898.2,
+        "limite_px": 1680
+      },
+      "subtitulo": {
+        "largura_px": 502.1,
+        "limite_px": 1680
+      },
+      "cards[0].titulo": {
+        "largura_px": 304.2,
+        "limite_px": 740
+      },
+      "cards[0].texto": {
+        "largura_px": 365.1,
+        "limite_px": 740
+      },
+      "cards[1].titulo": {
+        "largura_px": 305.5,
+        "limite_px": 740
+      },
+      "cards[1].texto": {
+        "largura_px": 341.4,
+        "limite_px": 740
+      },
+      "cards[2].titulo": {
+        "largura_px": 148.9,
+        "limite_px": 740
+      },
+      "cards[2].texto": {
+        "largura_px": 379.1,
+        "limite_px": 740
+      },
+      "cards[3].titulo": {
+        "largura_px": 208.9,
+        "limite_px": 740
+      },
+      "cards[3].texto": {
+        "largura_px": 384.2,
+        "limite_px": 740
+      }
+    },
+    "12-recapitulacao": {
+      "titulo": {
+        "largura_px": 517.1,
+        "limite_px": 1680
+      },
+      "subtitulo": {
+        "largura_px": 694.6,
+        "limite_px": 1680
+      },
+      "cards[0].titulo": {
+        "largura_px": 281.9,
+        "limite_px": 740
+      },
+      "cards[0].texto": {
+        "largura_px": 401.3,
+        "limite_px": 740
+      },
+      "cards[1].titulo": {
+        "largura_px": 397.4,
+        "limite_px": 740
+      },
+      "cards[1].texto": {
+        "largura_px": 422.5,
+        "limite_px": 740
+      },
+      "cards[2].titulo": {
+        "largura_px": 281.9,
+        "limite_px": 740
+      },
+      "cards[2].texto": {
+        "largura_px": 382.8,
+        "limite_px": 740
+      },
+      "cards[3].titulo": {
+        "largura_px": 335.8,
+        "limite_px": 740
+      },
+      "cards[3].texto": {
+        "largura_px": 386.3,
+        "limite_px": 740
+      }
+    }
+  },
+  "hashes_sha256": {
+    "diagramas.json": "c0c5a461aca62bf56ab4056afb28b4d8d8bfdb31006c57d02a842b55d0c1cbf2",
+    "roteiro.json": "b600b9ea908c01098b8b3cf00b4b6f731f800834d7f6d8dcdd5ef569c79b94a1"
+  }
+}

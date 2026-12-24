@@ -1,0 +1,193 @@
+{
+  "etapa": 5,
+  "status": "done",
+  "escopo_declarado": "terminal real codigo-antes-execucao erro/correcao cenas de codigo 03-11 (escopo etapa5 ambiguo nas 11 etapas; parte deterministica seguinte)",
+  "ferramentas": {
+    "asciinema": "2.4.0",
+    "agg": "1.5.0",
+    "ffmpeg": "pad 1920x1080 sem Pillow"
+  },
+  "frame_prova_deg1": {
+    "path": "frames/frame_codigo_etapa5.png",
+    "sha256": "ddd2190f2f81e62a5ecfe3c2f2440d3612290f2e976b90d9d418b3ea45ae8259",
+    "dimensoes": [
+      1920,
+      1080
+    ]
+  },
+  "takes": [
+    {
+      "cena": "03-if-else-idade",
+      "cast": "terminal/03-if-else-idade/terminal.cast",
+      "gif": "terminal/03-if-else-idade/terminal.gif",
+      "frame_codigo": "frames/03-if-else-idade-codigo.png",
+      "cast_sha256": "73121442ef5f894efe81f3ca827d3e0f4718c988f9d7e9b1b21528fa0a30e0b1",
+      "gif_sha256": "adf0156782e3947b59e449867cf920d621074c8330133487889c9e895ae958d2",
+      "frame_sha256": "889f0d6f952c80cd3076aa2f8963303b2a042a4f41c3d4f80c39e2eac3b102cb",
+      "codigo_antes_execucao": true,
+      "saida_correta_esperada": "maior de idade",
+      "sem_home": true,
+      "ok": true,
+      "frame_dimensoes": [
+        1920,
+        1080
+      ],
+      "prompt_sanitizado": true,
+      "saida_ok": true
+    },
+    {
+      "cena": "04-fronteira",
+      "cast": "terminal/04-fronteira/terminal.cast",
+      "gif": "terminal/04-fronteira/terminal.gif",
+      "frame_codigo": "frames/04-fronteira-codigo.png",
+      "cast_sha256": "67afd74e239c3941c1aec333a307aab58e8c6d0ea6641bd0108a721faa51a1fc",
+      "gif_sha256": "90a62ce5f176d726f6a7b8532f1d27a01652a21d818d07dee888e6c0aed75f19",
+      "frame_sha256": "49cd5769d45d567fb344dfbe3676336f29d9c67e5b511c9179c4aef1f029bfa7",
+      "codigo_antes_execucao": true,
+      "saida_correta_esperada": "aprovado",
+      "sem_home": true,
+      "ok": true,
+      "frame_dimensoes": [
+        1920,
+        1080
+      ],
+      "prompt_sanitizado": true,
+      "saida_ok": true
+    },
+    {
+      "cena": "05-elif-nota",
+      "cast": "terminal/05-elif-nota/terminal.cast",
+      "gif": "terminal/05-elif-nota/terminal.gif",
+      "frame_codigo": "frames/05-elif-nota-codigo.png",
+      "cast_sha256": "c52830603943e22203735a0e114dc9b691d51f53860db62ec1f80d3fb37bb0b4",
+      "gif_sha256": "998f94c4801d8115482b5fbe1de57cacb35dc97259f91f248d2e25e1ac8412ac",
+      "frame_sha256": "6e7cd50352d24161d7d43f3605ceff1d2ba1a1eb84542bbc82a57bfe30f2cdaa",
+      "codigo_antes_execucao": true,
+      "saida_correta_esperada": "aprovado",
+      "sem_home": true,
+      "ok": true,
+      "frame_dimensoes": [
+        1920,
+        1080
+      ],
+      "prompt_sanitizado": true,
+      "saida_ok": true
+    },
+    {
+      "cena": "06-ordem",
+      "cast": "terminal/06-ordem/terminal.cast",
+      "gif": "terminal/06-ordem/terminal.gif",
+      "frame_codigo": "frames/06-ordem-codigo.png",
+      "cast_sha256": "df71ac2422c4bfadf8363b2803243a00d7b4eb613d14f0db67ff74bfde39fbbb",
+      "gif_sha256": "0f1ad1e758d90850656ec4ef3acb20727a736f421651fe626fce6970c56d5f08",
+      "frame_sha256": "62b65be094715e20cab4c9f46ec709202a25f01c1a32716a8bb81ff09dde6d6c",
+      "codigo_antes_execucao": true,
+      "saida_correta_esperada": "desconto 20%",
+      "sem_home": true,
+      "ok": true,
+      "frame_dimensoes": [
+        1920,
+        1080
+      ],
+      "prompt_sanitizado": true,
+      "saida_ok": true
+    },
+    {
+      "cena": "07-indentacao",
+      "cast": "terminal/07-indentacao/terminal.cast",
+      "gif": "terminal/07-indentacao/terminal.gif",
+      "frame_codigo": "frames/07-indentacao-codigo.png",
+      "cast_sha256": "9008a9e87a0c15cbfef0db66701fcb865d94c9ac4c1825e9a96ffb00e7cbfa3f",
+      "gif_sha256": "436c61378ee917d62f94c86672ec43b0d8958deec0d4aa08e5ff7c1559443f4c",
+      "frame_sha256": "e7eef919049aaf64bece94ae4b533fab3ca4105bb2b90b6d907e2dd6a98e58db",
+      "codigo_antes_execucao": true,
+      "saida_correta_esperada": "maior de idade",
+      "sem_home": true,
+      "ok": true,
+      "frame_dimensoes": [
+        1920,
+        1080
+      ],
+      "prompt_sanitizado": true,
+      "saida_ok": true
+    },
+    {
+      "cena": "08-and-or-not",
+      "cast": "terminal/08-and-or-not/terminal.cast",
+      "gif": "terminal/08-and-or-not/terminal.gif",
+      "frame_codigo": "frames/08-and-or-not-codigo.png",
+      "cast_sha256": "c8518221bf0fe3c20a16fdbee721a088f5953871efee94910e9162d20d4c0b2f",
+      "gif_sha256": "08311bd4de5a3b463e7ee16752ff2e9341cbc1218b72dbf0fa6d04c4e2f99b9d",
+      "frame_sha256": "4eb8bf1f4c13fb1c46bf0262cac5cec94d509a637b5f829babc7d0fcb6089661",
+      "codigo_antes_execucao": true,
+      "saida_correta_esperada": "negado",
+      "sem_home": true,
+      "ok": true,
+      "frame_dimensoes": [
+        1920,
+        1080
+      ],
+      "prompt_sanitizado": true,
+      "saida_ok": true
+    },
+    {
+      "cena": "09-shell",
+      "cast": "terminal/09-shell/terminal.cast",
+      "gif": "terminal/09-shell/terminal.gif",
+      "frame_codigo": "frames/09-shell-codigo.png",
+      "cast_sha256": "1f785329e4f0ee4f19c307c01b7c112494134461ad39ffe83a79110611c4254a",
+      "gif_sha256": "d8d283b5dbbc2e18affb3a255e50bbadf8ae6d7cabd82f085cad32e0d50f39fc",
+      "frame_sha256": "ce67042e91fb3bef288c4efe5f48c767c4443fa6ea7b425c2672bfde4adcf13c",
+      "codigo_antes_execucao": true,
+      "saida_correta_esperada": "maior de idade",
+      "sem_home": true,
+      "ok": true,
+      "frame_dimensoes": [
+        1920,
+        1080
+      ],
+      "prompt_sanitizado": true,
+      "saida_ok": true
+    },
+    {
+      "cena": "10-bilheteria",
+      "cast": "terminal/10-bilheteria/terminal.cast",
+      "gif": "terminal/10-bilheteria/terminal.gif",
+      "frame_codigo": "frames/10-bilheteria-codigo.png",
+      "cast_sha256": "953c810252e0466619a050e94de153647484929f3e76d22306dc113cac05619a",
+      "gif_sha256": "1157a997f00dc0730f0f4ac71869949395cbe5b1bea44436b798363203a4d837",
+      "frame_sha256": "f271badcb2bb946972247671a5574fce3944bd7af4781be3946a22f70086899e",
+      "codigo_antes_execucao": true,
+      "saida_correta_esperada": "gratis",
+      "sem_home": true,
+      "ok": true,
+      "frame_dimensoes": [
+        1920,
+        1080
+      ],
+      "prompt_sanitizado": true,
+      "saida_ok": true
+    },
+    {
+      "cena": "11-exercicio",
+      "cast": "terminal/11-exercicio/terminal.cast",
+      "gif": "terminal/11-exercicio/terminal.gif",
+      "frame_codigo": "frames/11-exercicio-codigo.png",
+      "cast_sha256": "b2ad891d6d899ba20b3c264ed427bf274ff4d09a22a6b85cb66585c4bb491504",
+      "gif_sha256": "2fa69ee37ce937e040ff28091a79d07d56a1b264fc564debb5a7cc80889df2df",
+      "frame_sha256": "35ea7ee74a921fb037dbc835ee8a2d1b8f6bcd8b584df6dd03151c3a26cfd9a1",
+      "codigo_antes_execucao": true,
+      "saida_correta_esperada": "aprovado",
+      "sem_home": true,
+      "ok": true,
+      "frame_dimensoes": [
+        1920,
+        1080
+      ],
+      "prompt_sanitizado": true,
+      "saida_ok": true
+    }
+  ],
+  "comando": "python3 scripts/gerar_etapa5.py && python3 scripts/validar_etapa5.py",
+  "exit": 0
+}

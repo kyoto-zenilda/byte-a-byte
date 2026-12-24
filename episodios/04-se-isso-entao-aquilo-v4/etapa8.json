@@ -1,0 +1,177 @@
+{
+  "etapa": 8,
+  "degrau": 1,
+  "status": "done",
+  "escopo": "validacao legendas ep4-v4.srt; audio e srt nao alterados",
+  "arquivo": "ep4-v4.srt",
+  "sha256": "71e25eb8ea55aa7dfaa871dee0214f77d9778641089673faeb587f698f2c3b71",
+  "bytes": 21157,
+  "cues": 228,
+  "checks": {
+    "cues_228": true,
+    "numeracao_1_228": true,
+    "monotonicidade": true,
+    "sem_sobreposicao": true,
+    "sem_gaps": true,
+    "offset_acumulado_confere": true,
+    "cobertura_inicio_zero": true
+  },
+  "primeira_cue_inicio_s": 0.0,
+  "ultima_cue": {
+    "n": 228,
+    "inicio_s": 919.94,
+    "fim_s": 924.12
+  },
+  "duracao_video_s": 924.1,
+  "soma_audio_cenas_ffprobe_s": 924.04,
+  "cobertura": {
+    "span_cues_s": 924.12,
+    "fim_ultima_cue_menos_video_s": 0.02,
+    "fim_ultima_cue_menos_soma_audio_s": 0.08,
+    "nota": "ultima cue termina 924,120 (roteiro/master); video 924,10 e soma audio ffprobe 924,04: cena 12 rendeu 94,992s de 95,072s pedidos (padding AAC final do master, etapa7 conferencia_duracao). Excedente de 0,020s sobre o video / 0,080s sobre o audio, registrado, nao corrigido nesta etapa."
+  },
+  "gaps": [],
+  "sobreposicoes": [],
+  "duracao_cue_min_s": 0.439,
+  "duracao_cue_max_s": 5.831,
+  "nomes_pessoais": {
+    "buscados": [
+      "Tamakoshi",
+      "Marina",
+      "Lucinei",
+      "Zenilda",
+      "Shiryu",
+      "Muse",
+      "Kodama"
+    ],
+    "ocorrencias": [],
+    "total": 0,
+    "nota": "busca textual nas cues do srt; nomes no audio original persistem como ressalva declarada (Rota B), nao alterados"
+  },
+  "offset_acumulado_vs_manifesto": [
+    {
+      "cena": "01-abertura",
+      "cues": [
+        1,
+        14
+      ],
+      "offset_acumulado_ffprobe_s": 0.0,
+      "inicio_primeira_cue_s": 0.0,
+      "delta_s": 0.0
+    },
+    {
+      "cena": "02-condicao",
+      "cues": [
+        15,
+        32
+      ],
+      "offset_acumulado_ffprobe_s": 57.328,
+      "inicio_primeira_cue_s": 57.328,
+      "delta_s": 0.0
+    },
+    {
+      "cena": "03-if-else-idade",
+      "cues": [
+        33,
+        50
+      ],
+      "offset_acumulado_ffprobe_s": 128.917,
+      "inicio_primeira_cue_s": 128.917,
+      "delta_s": 0.0
+    },
+    {
+      "cena": "04-fronteira",
+      "cues": [
+        51,
+        63
+      ],
+      "offset_acumulado_ffprobe_s": 203.117,
+      "inicio_primeira_cue_s": 203.117,
+      "delta_s": -0.0
+    },
+    {
+      "cena": "05-elif-nota",
+      "cues": [
+        64,
+        85
+      ],
+      "offset_acumulado_ffprobe_s": 261.176,
+      "inicio_primeira_cue_s": 261.176,
+      "delta_s": -0.0
+    },
+    {
+      "cena": "06-ordem",
+      "cues": [
+        86,
+        93
+      ],
+      "offset_acumulado_ffprobe_s": 346.818,
+      "inicio_primeira_cue_s": 346.818,
+      "delta_s": -0.0
+    },
+    {
+      "cena": "07-indentacao",
+      "cues": [
+        94,
+        109
+      ],
+      "offset_acumulado_ffprobe_s": 382.973,
+      "inicio_primeira_cue_s": 382.973,
+      "delta_s": -0.0
+    },
+    {
+      "cena": "08-and-or-not",
+      "cues": [
+        110,
+        137
+      ],
+      "offset_acumulado_ffprobe_s": 447.085,
+      "inicio_primeira_cue_s": 447.085,
+      "delta_s": -0.0
+    },
+    {
+      "cena": "09-shell",
+      "cues": [
+        138,
+        154
+      ],
+      "offset_acumulado_ffprobe_s": 560.021,
+      "inicio_primeira_cue_s": 560.021,
+      "delta_s": -0.0
+    },
+    {
+      "cena": "10-bilheteria",
+      "cues": [
+        155,
+        179
+      ],
+      "offset_acumulado_ffprobe_s": 625.18,
+      "inicio_primeira_cue_s": 625.18,
+      "delta_s": -0.0
+    },
+    {
+      "cena": "11-exercicio",
+      "cues": [
+        180,
+        203
+      ],
+      "offset_acumulado_ffprobe_s": 722.887,
+      "inicio_primeira_cue_s": 722.887,
+      "delta_s": -0.0
+    },
+    {
+      "cena": "12-recapitulacao",
+      "cues": [
+        204,
+        228
+      ],
+      "offset_acumulado_ffprobe_s": 829.048,
+      "inicio_primeira_cue_s": 829.048,
+      "delta_s": 0.0
+    }
+  ],
+  "manifesto_sincronia_sha256": "3704678fa93d46bf116e25539cfef805b85cd3b8a4021ba6ffd801f4dcf9fbdd",
+  "comando": "python3 scripts/validar_etapa8.py",
+  "exit": 0,
+  "proximo_passo": "aguardar despacho etapa 9 (nao avancar)"
+}

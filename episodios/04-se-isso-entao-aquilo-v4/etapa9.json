@@ -1,0 +1,206 @@
+{
+  "etapa": 9,
+  "status": "done",
+  "escopo": "QA completo + retake cena07 sem /tmp no traceback + remontagem clipe07/final",
+  "degrau1": {
+    "arquivo": "etapa9-degrau1.json",
+    "sha256": "b0371cf075b641bb5c89511ead466e7df90ea7f9336b25271c11f9a0c6c22492",
+    "testes": {
+      "comando": "/home/hatch/workspace/canal-youtube/motor-v4/.venv-tools/bin/python -m coverage run --source=scripts,tests -m unittest discover -s tests -v",
+      "exit": 0,
+      "total": 8,
+      "resultado": "OK"
+    },
+    "cobertura_percentual": 14,
+    "scanner_pre_retake_caminhos": [
+      {
+        "arquivo": "terminal/07-indentacao/terminal.cast",
+        "caminho": "/tmp/byteabyte-07/erro.py\\"
+      }
+    ]
+  },
+  "retake_cena07": {
+    "cast_sha256": "7a0196ef4d94a71e1a7b203eb3ee93049756e19b370887bf2c1371372ffc2273",
+    "gif_sha256": "be7391ada8d5c8121a3641742b7c82a3c5503c92000cda6c0724c3d2e8e435ae",
+    "gif_duracao_s": 19.56,
+    "frame_codigo_sha256": "e7eef919049aaf64bece94ae4b533fab3ca4105bb2b90b6d907e2dd6a98e58db",
+    "metodo": "asciinema+agg reais; mount namespace bind em /aula p/ traceback sem /tmp nem /home; codigo numerado (nl -ba) antes da execucao, diff, correcao (retake executado na rodada anterior, QA retomado com --qa-only)",
+    "checks": {
+      "sem_tmp": true,
+      "sem_home": true,
+      "traceback_limpo": true,
+      "codigo_antes_execucao": true,
+      "prompt_sanitizado": true,
+      "correcao_ok": true
+    }
+  },
+  "remontagem": {
+    "clipe07_delta_real_s": 0.012,
+    "segmentos": [
+      {
+        "tipo": "img",
+        "fonte": "frames/07-indentacao-etapa01.png",
+        "frames": 334,
+        "duracao_s": 11.133333
+      },
+      {
+        "tipo": "img",
+        "fonte": "frames/07-indentacao-etapa02.png",
+        "frames": 334,
+        "duracao_s": 11.133333
+      },
+      {
+        "tipo": "img",
+        "fonte": "frames/07-indentacao-etapa03.png",
+        "frames": 334,
+        "duracao_s": 11.133333
+      },
+      {
+        "tipo": "img",
+        "fonte": "frames/07-indentacao-etapa04.png",
+        "frames": 334,
+        "duracao_s": 11.133333
+      },
+      {
+        "tipo": "gif",
+        "fonte": "terminal/07-indentacao/terminal.gif",
+        "frames": 587,
+        "duracao_s": 19.566667
+      }
+    ],
+    "manifesto_sincronia_sha256": "cab5059a9b43726ba5ca1a5419ec167081347043855598e60c65cf0c968cfba1"
+  },
+  "qa": {
+    "video": {
+      "arquivo": "ep4-v4.mp4",
+      "sha256": "ac868892dbdc43a4eaa3deb6de842732c867c470b0e2ba381f1dc6a2ea80c3f2",
+      "bytes": 37959373,
+      "duracao_s": 924.1,
+      "largura": 1920,
+      "altura": 1080,
+      "fps": "30/1",
+      "codec_video": "h264",
+      "codec_audio": "aac"
+    },
+    "loudness_final_lufs": -14.1,
+    "deltas_clipes": [
+      {
+        "cena": "01-abertura",
+        "delta_s": 0.005333,
+        "clipe_sha256": "3289204d80b5bbfd23fcdde654fb35bcca4ef16bd79fc7b128e2e7c7d37728fc"
+      },
+      {
+        "cena": "02-condicao",
+        "delta_s": 0.011,
+        "clipe_sha256": "1ab086a07a5104407b8ee4725aa35cb023165f0547452f6b6536dd5d6c315057"
+      },
+      {
+        "cena": "03-if-else-idade",
+        "delta_s": 0.0,
+        "clipe_sha256": "e4461397013d690e2ca40590d86b81df18865bf2b98dd9c361a60d9a272a5c15"
+      },
+      {
+        "cena": "04-fronteira",
+        "delta_s": 0.007667,
+        "clipe_sha256": "c7f808d10f380eb92c149486e9fdbf6cd96d1d4de27ba8ef16ff84d6e117facd"
+      },
+      {
+        "cena": "05-elif-nota",
+        "delta_s": 0.008667,
+        "clipe_sha256": "0d8d48823f52872148833851f56dcf0fe9abcb699161209ab9cceba9dc3cc388"
+      },
+      {
+        "cena": "06-ordem",
+        "delta_s": 0.011667,
+        "clipe_sha256": "f51e256b7693ca9f9c21562ce51600acadc895e9b6f3df83ce19c22afcab4174"
+      },
+      {
+        "cena": "07-indentacao",
+        "delta_s": 0.012,
+        "clipe_sha256": "f3af50a5a51e47459c81ff8614d2f061dab71841d112fe3c54155fbcc212fe08"
+      },
+      {
+        "cena": "08-and-or-not",
+        "delta_s": 0.002667,
+        "clipe_sha256": "d0e8977c3e4fe24295c28c65bf8e3f4246c176c676cef8ed2012410e103945f5"
+      },
+      {
+        "cena": "09-shell",
+        "delta_s": 0.007667,
+        "clipe_sha256": "30a4953b3d8eea0d60321c83b848c9fa213bc9eb09cc938615275c0ab6fc812c"
+      },
+      {
+        "cena": "10-bilheteria",
+        "delta_s": 0.007,
+        "clipe_sha256": "ca207dd72bfeb7a2506366069932c794aaf09c7d36fbfd86035368a689f9afea"
+      },
+      {
+        "cena": "11-exercicio",
+        "delta_s": 0.005667,
+        "clipe_sha256": "086782350a845f30a9059640458b2195ff99d025a6e62ec3ce0222325981cc28"
+      },
+      {
+        "cena": "12-recapitulacao",
+        "delta_s": 0.008,
+        "clipe_sha256": "15049b01ef30c1cac197b60b210629c576a3b0acaf5c9d291d420383d6c7b3c6"
+      }
+    ],
+    "delta_max_s": 0.012,
+    "legendas": {
+      "cues": 228,
+      "sha256": "71e25eb8ea55aa7dfaa871dee0214f77d9778641089673faeb587f698f2c3b71"
+    },
+    "paleta": {
+      "cores": [
+        "#0F1115",
+        "#232834",
+        "#181C24",
+        "#3776AB",
+        "#FFC107",
+        "#43A047",
+        "#E53935"
+      ],
+      "svgs": 44,
+      "fora_da_paleta": []
+    },
+    "scanner_pos_retake": {
+      "arquivos_varridos": 98,
+      "segredos": [],
+      "nomes_entregaveis": [],
+      "caminhos_absolutos_cast_srt": [],
+      "nota": "nomes buscados em entregaveis (srt/cast/svg); nomes no audio original = ressalva Rota B declarada; HOME=/tmp nos drivers e configuracao, nao exibicao"
+    },
+    "checks": {
+      "1920x1080": true,
+      "fps30": true,
+      "loudness_-14_mais_menos_1": true,
+      "delta_max_clipes_le_0.05": true,
+      "cues_228": true,
+      "sem_segredos": true,
+      "sem_nomes_entregaveis": true,
+      "sem_caminhos_absolutos_cast_srt": true,
+      "paleta_svg_ok": true
+    },
+    "ok": true
+  },
+  "ressalvas": [
+    "nomes no audio original persistem (Rota B, declarado)",
+    "traceback exibe /aula/erro.py (mount namespace), sem /tmp nem /home"
+  ],
+  "comando": "python3 scripts/qa_etapa9.py",
+  "exit": 0,
+  "proximo_passo": "aguardar despacho etapa 10 (nao avancar)",
+  "cobertura_correcao": {
+    "motivo": "cobertura scripts+tests 14% abaixo do contrato >=90%; correcao sem excluir arquivos do denominador",
+    "comando": "../motor-v4/.venv-tools/bin/python -m coverage run --source=scripts,tests -m unittest discover -s tests",
+    "exit": 0,
+    "testes_total": 26,
+    "testes_resultado": "OK",
+    "cobertura_scripts_tests_percentual": 99,
+    "cobertura_so_scripts_percentual": 98,
+    "relatorio": "Name                              Stmts   Miss  Cover\n-----------------------------------------------------\nscripts/conferir_etapa4.py           26      0   100%\nscripts/gerar_diagramas.py           55      2    96%\nscripts/gerar_etapa5.py              39      0   100%\nscripts/gerar_roteiro.py             42      1    98%\nscripts/montar_etapa7.py            142      3    98%\nscripts/qa_etapa9.py                119      0   100%\nscripts/terminal_driver.py           21      3    86%\nscripts/validar_etapa5.py            32      0   100%\nscripts/validar_etapa6.py            39      0   100%\nscripts/validar_etapa8.py            45      2    96%\nscripts/validar_roteiro.py           14      0   100%\ntests/test_cobertura_scripts.py     332      1    99%\ntests/test_diagramas.py              17      1    94%\ntests/test_etapa5.py                 14      0   100%\ntests/test_etapa6.py                 11      0   100%\ntests/test_etapa7.py                 20      0   100%\ntests/test_etapa8.py                 16      1    94%\ntests/test_roteiro.py                13      0   100%\n-----------------------------------------------------\nTOTAL                               997     14    99%\n",
+    "metodo": "tests/test_cobertura_scripts.py executa funcoes/validadores/main de todos os 11 scripts em fixtures tmp (BASE/V4 redirecionados); mocks declarados somente de subprocess pesado (ffmpeg/ffprobe/asciinema/agg/coverage) e pty/exec do terminal_driver; cairosvg real nos diagramas; sem remontar video longo",
+    "refatoracao": "conferir_etapa4.py e validar_etapa5.py: corpo top-level envolvido em main() com guard __main__ (comportamento/saidas identicos), p/ importabilidade",
+    "linhas_nao_cobertas": "gerar_diagramas 57,83; gerar_roteiro 35; montar_etapa7 236-238 (__main__); terminal_driver 17-18,26 (drain OSError/__main__); validar_etapa8 34,96"
+  }
+}

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+<rect width="1920" height="1080" fill="#0F1115"/>
+<g stroke="#232834" stroke-width="1">
+<path d="M120 0V1080M360 0V1080M600 0V1080M840 0V1080M1080 0V1080M1320 0V1080M1560 0V1080M1800 0V1080"/>
+<path d="M0 180H1920M0 360H1920M0 540H1920M0 720H1920M0 900H1920"/>
+</g>
+<text x="120" y="150" font-family="DejaVu Sans" font-size="72" font-weight="bold" fill="#FFFFFF">Se isso, então aquilo</text>
+<text x="120" y="220" font-family="DejaVu Sans" font-size="40" fill="#FFC107">Como o programa toma decisões</text>
+<g opacity="1"><rect x="120" y="300" width="820" height="240" rx="24" fill="#181C24" stroke="#3776AB" stroke-width="6"/><text x="160" y="400" font-family="DejaVu Sans" font-size="46" font-weight="bold" fill="#3776AB">Uma pergunta clara</text><text x="160" y="470" font-family="DejaVu Sans" font-size="38" fill="#FFFFFF">verdadeiro ou falso?</text></g>
+<g opacity="1"><rect x="980" y="300" width="820" height="240" rx="24" fill="#181C24" stroke="#43A047" stroke-width="6"/><text x="1020" y="400" font-family="DejaVu Sans" font-size="46" font-weight="bold" fill="#43A047">Se for sim</text><text x="1020" y="470" font-family="DejaVu Sans" font-size="38" fill="#FFFFFF">segue um caminho</text></g>
+<g opacity="0.35"><rect x="120" y="600" width="820" height="240" rx="24" fill="#181C24" stroke="#E53935" stroke-width="6" stroke-dasharray="14 10"/><text x="160" y="700" font-family="DejaVu Sans" font-size="46" font-weight="bold" fill="#E53935">Se for não</text><text x="160" y="770" font-family="DejaVu Sans" font-size="38" fill="#FFFFFF">segue outro caminho</text></g>
+<g opacity="0.35"><rect x="980" y="600" width="820" height="240" rx="24" fill="#181C24" stroke="#FFC107" stroke-width="6" stroke-dasharray="14 10"/><text x="1020" y="700" font-family="DejaVu Sans" font-size="46" font-weight="bold" fill="#FFC107">Você prevê</text><text x="1020" y="770" font-family="DejaVu Sans" font-size="38" fill="#FFFFFF">depois executa e confere</text></g>
+<text x="120" y="1010" font-family="DejaVu Sans" font-size="32" fill="#3776AB">Byte a Byte • Programação + IA</text>
+</svg>

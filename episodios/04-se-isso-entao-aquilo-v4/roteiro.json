@@ -1,0 +1,204 @@
+{
+  "episodio": "04-se-isso-entao-aquilo",
+  "duracao_total_s": 924.12,
+  "fonte": {
+    "srt": "semana0-ep4-v3/ep4-v3.srt",
+    "cues": 228,
+    "falas": 69,
+    "metodo": "fronteira=cue inicial da 1a fala da cena; tempos de fala proporcionais (declarado, sem alinhamento forcado)"
+  },
+  "cenas": [
+    {
+      "id": "01-abertura",
+      "titulo": "Se isso, então aquilo",
+      "tipo": "svg",
+      "falas": [
+        1,
+        4
+      ],
+      "cues": [
+        1,
+        14
+      ],
+      "inicio": 0.0,
+      "fim": 57.328,
+      "duracao": 57.328
+    },
+    {
+      "id": "02-condicao",
+      "titulo": "Decisão começa com uma pergunta",
+      "tipo": "svg",
+      "falas": [
+        5,
+        9
+      ],
+      "cues": [
+        15,
+        32
+      ],
+      "inicio": 57.328,
+      "fim": 128.917,
+      "duracao": 71.589
+    },
+    {
+      "id": "03-if-else-idade",
+      "titulo": "if / else com a idade",
+      "tipo": "svg",
+      "falas": [
+        10,
+        14
+      ],
+      "cues": [
+        33,
+        50
+      ],
+      "inicio": 128.917,
+      "fim": 203.117,
+      "duracao": 74.2
+    },
+    {
+      "id": "04-fronteira",
+      "titulo": "O caso da fronteira",
+      "tipo": "svg",
+      "falas": [
+        15,
+        18
+      ],
+      "cues": [
+        51,
+        63
+      ],
+      "inicio": 203.117,
+      "fim": 261.176,
+      "duracao": 58.059
+    },
+    {
+      "id": "05-elif-nota",
+      "titulo": "elif: a escadinha de perguntas",
+      "tipo": "svg",
+      "falas": [
+        19,
+        25
+      ],
+      "cues": [
+        64,
+        85
+      ],
+      "inicio": 261.176,
+      "fim": 346.818,
+      "duracao": 85.642
+    },
+    {
+      "id": "06-ordem",
+      "titulo": "A ordem faz parte da lógica",
+      "tipo": "svg",
+      "falas": [
+        26,
+        27
+      ],
+      "cues": [
+        86,
+        93
+      ],
+      "inicio": 346.818,
+      "fim": 382.973,
+      "duracao": 36.155
+    },
+    {
+      "id": "07-indentacao",
+      "titulo": "Indentação é significado",
+      "tipo": "svg",
+      "falas": [
+        28,
+        32
+      ],
+      "cues": [
+        94,
+        109
+      ],
+      "inicio": 382.973,
+      "fim": 447.085,
+      "duracao": 64.112
+    },
+    {
+      "id": "08-and-or-not",
+      "titulo": "and, or, not",
+      "tipo": "svg",
+      "falas": [
+        33,
+        40
+      ],
+      "cues": [
+        110,
+        137
+      ],
+      "inicio": 447.085,
+      "fim": 560.021,
+      "duracao": 112.936
+    },
+    {
+      "id": "09-shell",
+      "titulo": "A mesma ideia no Shell",
+      "tipo": "svg",
+      "falas": [
+        41,
+        45
+      ],
+      "cues": [
+        138,
+        154
+      ],
+      "inicio": 560.021,
+      "fim": 625.18,
+      "duracao": 65.159
+    },
+    {
+      "id": "10-bilheteria",
+      "titulo": "Bilheteria: juntando tudo",
+      "tipo": "svg",
+      "falas": [
+        46,
+        52
+      ],
+      "cues": [
+        155,
+        179
+      ],
+      "inicio": 625.18,
+      "fim": 722.887,
+      "duracao": 97.707
+    },
+    {
+      "id": "11-exercicio",
+      "titulo": "Exercício: a nota",
+      "tipo": "terminal",
+      "falas": [
+        53,
+        59
+      ],
+      "cues": [
+        180,
+        203
+      ],
+      "inicio": 722.887,
+      "fim": 829.048,
+      "duracao": 106.161
+    },
+    {
+      "id": "12-recapitulacao",
+      "titulo": "Recapitulando",
+      "tipo": "svg",
+      "falas": [
+        60,
+        69
+      ],
+      "cues": [
+        204,
+        228
+      ],
+      "inicio": 829.048,
+      "fim": 924.12,
+      "duracao": 95.072
+    }
+  ]
+}

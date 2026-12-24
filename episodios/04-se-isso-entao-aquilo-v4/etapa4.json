@@ -1,0 +1,172 @@
+{
+  "etapa": 4,
+  "status": "done",
+  "cenas": [
+    {
+      "id": "01-abertura",
+      "tipo": "svg",
+      "frame_prova": "frames/01-abertura-etapa04.png",
+      "dimensoes": [
+        1920,
+        1080
+      ],
+      "paleta_ok": true,
+      "legivel": true,
+      "sha256": "a5cacf74510414e68e1c3bc601637322edda498f0a5efd085520f7413c839d7b",
+      "ok": true
+    },
+    {
+      "id": "02-condicao",
+      "tipo": "svg",
+      "frame_prova": "frames/02-condicao-etapa04.png",
+      "dimensoes": [
+        1920,
+        1080
+      ],
+      "paleta_ok": true,
+      "legivel": true,
+      "sha256": "99405c5984322dc1a76e09fad966b9cedf517f5b3c531eca13ed715771ebae27",
+      "ok": true
+    },
+    {
+      "id": "03-if-else-idade",
+      "tipo": "svg",
+      "frame_prova": "frames/03-if-else-idade-etapa04.png",
+      "dimensoes": [
+        1920,
+        1080
+      ],
+      "paleta_ok": true,
+      "legivel": true,
+      "sha256": "bcb5d7bd1c48498a63b7dd053f3ea0e1cc5691e6eb5f3b6432affce87233805f",
+      "ok": true
+    },
+    {
+      "id": "04-fronteira",
+      "tipo": "svg",
+      "frame_prova": "frames/04-fronteira-etapa04.png",
+      "dimensoes": [
+        1920,
+        1080
+      ],
+      "paleta_ok": true,
+      "legivel": true,
+      "sha256": "95ea135200bd84fc75340a5ef79acd30a5385da900a35d26e6f377c98d1ce326",
+      "ok": true
+    },
+    {
+      "id": "05-elif-nota",
+      "tipo": "svg",
+      "frame_prova": "frames/05-elif-nota-etapa04.png",
+      "dimensoes": [
+        1920,
+        1080
+      ],
+      "paleta_ok": true,
+      "legivel": true,
+      "sha256": "bb470d35e20057237632b024b102b2a48d12b3bcd51a1b68fb400ebd0371903c",
+      "ok": true
+    },
+    {
+      "id": "06-ordem",
+      "tipo": "svg",
+      "frame_prova": "frames/06-ordem-etapa04.png",
+      "dimensoes": [
+        1920,
+        1080
+      ],
+      "paleta_ok": true,
+      "legivel": true,
+      "sha256": "0ecf386c3a2c5c176913492f2c9e96f09cdd7a185b35213877ef2ae51b439849",
+      "ok": true
+    },
+    {
+      "id": "07-indentacao",
+      "tipo": "svg",
+      "frame_prova": "frames/07-indentacao-etapa04.png",
+      "dimensoes": [
+        1920,
+        1080
+      ],
+      "paleta_ok": true,
+      "legivel": true,
+      "sha256": "83a61f898bb93ef3af4d017974049b68d232e64f89163f5e4e0f5ce847f733fb",
+      "ok": true
+    },
+    {
+      "id": "08-and-or-not",
+      "tipo": "svg",
+      "frame_prova": "frames/08-and-or-not-etapa04.png",
+      "dimensoes": [
+        1920,
+        1080
+      ],
+      "paleta_ok": true,
+      "legivel": true,
+      "sha256": "9d208e91fbae08cc8d1400be48b733e5da3601300a63a86f691920e78e363d59",
+      "ok": true
+    },
+    {
+      "id": "09-shell",
+      "tipo": "svg",
+      "frame_prova": "frames/09-shell-etapa04.png",
+      "dimensoes": [
+        1920,
+        1080
+      ],
+      "paleta_ok": true,
+      "legivel": true,
+      "sha256": "8fd3eeb76f66bc0770f005a26b2503a7c55cb3887056b6820213511b9019d64b",
+      "ok": true
+    },
+    {
+      "id": "10-bilheteria",
+      "tipo": "svg",
+      "frame_prova": "frames/10-bilheteria-etapa04.png",
+      "dimensoes": [
+        1920,
+        1080
+      ],
+      "paleta_ok": true,
+      "legivel": true,
+      "sha256": "adcd494c3500023c0b92c3a57b417b9efc2706d57f433b24a1e2bbdbf4ef7ee9",
+      "ok": true
+    },
+    {
+      "id": "11-exercicio",
+      "tipo": "terminal",
+      "frame_prova": "frames/11-exercicio-terminal.png",
+      "dimensoes": [
+        1920,
+        1080
+      ],
+      "paleta_ok": null,
+      "legivel": true,
+      "sha256": "b8da431c7f7391c7cc65ce78db45cf580f59693d36bcca15c6a9aecd3afa85c7",
+      "ok": true
+    },
+    {
+      "id": "12-recapitulacao",
+      "tipo": "svg",
+      "frame_prova": "frames/12-recapitulacao-etapa04.png",
+      "dimensoes": [
+        1920,
+        1080
+      ],
+      "paleta_ok": true,
+      "legivel": true,
+      "sha256": "b5cdd197677102d0580d77880b933a31eae17087d7c0443f3c2e87bc001f53a6",
+      "ok": true
+    }
+  ],
+  "terminal": {
+    "cast_sha256": "333baae156383318322087ee296ebc81816260e00af65ef2070c38f35865c042",
+    "gif_sha256": "79d24068523c3d722f1dbbc74732c2bcf8d6917758e692fd137a239726934f90",
+    "codigo_antes_execucao": true,
+    "erro_real": true,
+    "sem_home": true,
+    "prompt_sanitizado": true
+  },
+  "comando": "python3 scripts/conferir_etapa4.py",
+  "exit": 0
+}

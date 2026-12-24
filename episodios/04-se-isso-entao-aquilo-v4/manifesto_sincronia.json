@@ -1,0 +1,554 @@
+{
+  "etapa": 7,
+  "degrau": 1,
+  "status": "done",
+  "metodo_prova": "audio por cena cortado do master v3 (Rota B) e medido com ffprobe (amostras PCM 48kHz); video travado em frames=round(audio*30fps), delta maximo teorico meio frame=0,0167s; segmentos por maior resto somando exatamente os frames da cena. Nao e proporcao estimada.",
+  "master": "../semana0-ep4-v3/ep4-v3.mp4",
+  "master_sha256": "0678ed2b9e62cad0480789658582a3bb93ab03d6c6ecae51560482e775dbb1cd",
+  "fps": 30,
+  "limite_delta_s": 0.05,
+  "delta_max_planejado_s": 0.012,
+  "duracao_total_audio_s": 924.04,
+  "cenas": [
+    {
+      "cena": "01-abertura",
+      "tipo": "svg",
+      "corte_master_s": [
+        0.0,
+        57.328
+      ],
+      "audio": "audio/01-abertura.wav",
+      "audio_sha256": "bfd817c1f94cbb989a179dee72cda1bb30998b75d4bec2c65b8e666b18df4355",
+      "audio_duracao_ffprobe_s": 57.328,
+      "video_frames_planejados": 1720,
+      "fps": 30,
+      "video_duracao_planejada_s": 57.333333,
+      "delta_planejado_s": 0.005333,
+      "segmentos": [
+        {
+          "tipo": "img",
+          "fonte": "frames/01-abertura-etapa01.png",
+          "frames": 430,
+          "duracao_s": 14.333333
+        },
+        {
+          "tipo": "img",
+          "fonte": "frames/01-abertura-etapa02.png",
+          "frames": 430,
+          "duracao_s": 14.333333
+        },
+        {
+          "tipo": "img",
+          "fonte": "frames/01-abertura-etapa03.png",
+          "frames": 430,
+          "duracao_s": 14.333333
+        },
+        {
+          "tipo": "img",
+          "fonte": "frames/01-abertura-etapa04.png",
+          "frames": 430,
+          "duracao_s": 14.333333
+        }
+      ]
+    },
+    {
+      "cena": "02-condicao",
+      "tipo": "svg",
+      "corte_master_s": [
+        57.328,
+        128.917
+      ],
+      "audio": "audio/02-condicao.wav",
+      "audio_sha256": "c3398f3a11d4d0b2a7cc8b864edf40bda58704424a4d4824d37015b81212a02e",
+      "audio_duracao_ffprobe_s": 71.589,
+      "video_frames_planejados": 2148,
+      "fps": 30,
+      "video_duracao_planejada_s": 71.6,
+      "delta_planejado_s": 0.011,
+      "segmentos": [
+        {
+          "tipo": "img",
+          "fonte": "frames/02-condicao-etapa01.png",
+          "frames": 537,
+          "duracao_s": 17.9
+        },
+        {
+          "tipo": "img",
+          "fonte": "frames/02-condicao-etapa02.png",
+          "frames": 537,
+          "duracao_s": 17.9
+        },
+        {
+          "tipo": "img",
+          "fonte": "frames/02-condicao-etapa03.png",
+          "frames": 537,
+          "duracao_s": 17.9
+        },
+        {
+          "tipo": "img",
+          "fonte": "frames/02-condicao-etapa04.png",
+          "frames": 537,
+          "duracao_s": 17.9
+        }
+      ]
+    },
+    {
+      "cena": "03-if-else-idade",
+      "tipo": "svg",
+      "corte_master_s": [
+        128.917,
+        203.117
+      ],
+      "audio": "audio/03-if-else-idade.wav",
+      "audio_sha256": "4b2863c1f5b052e399f222d85689f00a2fe0751adb41df0a2e2771d34a6997e7",
+      "audio_duracao_ffprobe_s": 74.2,
+      "video_frames_planejados": 2226,
+      "fps": 30,
+      "video_duracao_planejada_s": 74.2,
+      "delta_planejado_s": 0.0,
+      "segmentos": [
+        {
+          "tipo": "img",
+          "fonte": "frames/03-if-else-idade-etapa01.png",
+          "frames": 410,
+          "duracao_s": 13.666667
+        },
+        {
+          "tipo": "img",
+          "fonte": "frames/03-if-else-idade-etapa02.png",
+          "frames": 410,
+          "duracao_s": 13.666667
+        },
+        {
+          "tipo": "img",
+          "fonte": "frames/03-if-else-idade-etapa03.png",
+          "frames": 410,
+          "duracao_s": 13.666667
+        },
+        {
+          "tipo": "img",
+          "fonte": "frames/03-if-else-idade-etapa04.png",
+          "frames": 409,
+          "duracao_s": 13.633333
+        },
+        {
+          "tipo": "gif",
+          "fonte": "terminal/03-if-else-idade/terminal.gif",
+          "frames": 587,
+          "duracao_s": 19.566667
+        }
+      ]
+    },
+    {
+      "cena": "04-fronteira",
+      "tipo": "svg",
+      "corte_master_s": [
+        203.117,
+        261.176
+      ],
+      "audio": "audio/04-fronteira.wav",
+      "audio_sha256": "3a98172581b13ddc165d707d7b67b925a03167cc6a752b9827ee0f8ca373499c",
+      "audio_duracao_ffprobe_s": 58.059,
+      "video_frames_planejados": 1742,
+      "fps": 30,
+      "video_duracao_planejada_s": 58.066667,
+      "delta_planejado_s": 0.007667,
+      "segmentos": [
+        {
+          "tipo": "img",
+          "fonte": "frames/04-fronteira-etapa01.png",
+          "frames": 289,
+          "duracao_s": 9.633333
+        },
+        {
+          "tipo": "img",
+          "fonte": "frames/04-fronteira-etapa02.png",
+          "frames": 289,
+          "duracao_s": 9.633333
+        },
+        {
+          "tipo": "img",
+          "fonte": "frames/04-fronteira-etapa03.png",
+          "frames": 289,
+          "duracao_s": 9.633333
+        },
+        {
+          "tipo": "img",
+          "fonte": "frames/04-fronteira-etapa04.png",
+          "frames": 289,
+          "duracao_s": 9.633333
+        },
+        {
+          "tipo": "gif",
+          "fonte": "terminal/04-fronteira/terminal.gif",
+          "frames": 586,
+          "duracao_s": 19.533333
+        }
+      ]
+    },
+    {
+      "cena": "05-elif-nota",
+      "tipo": "svg",
+      "corte_master_s": [
+        261.176,
+        346.818
+      ],
+      "audio": "audio/05-elif-nota.wav",
+      "audio_sha256": "a9b40419c941b0cec9c2c2e27488f3f84961e26c926e84f77c3d9caa0426374a",
+      "audio_duracao_ffprobe_s": 85.642,
+      "video_frames_planejados": 2569,
+      "fps": 30,
+      "video_duracao_planejada_s": 85.633333,
+      "delta_planejado_s": 0.008667,
+      "segmentos": [
+        {
+          "tipo": "img",
+          "fonte": "frames/05-elif-nota-etapa01.png",
+          "frames": 496,
+          "duracao_s": 16.533333
+        },
+        {
+          "tipo": "img",
+          "fonte": "frames/05-elif-nota-etapa02.png",
+          "frames": 496,
+          "duracao_s": 16.533333
+        },
+        {
+          "tipo": "img",
+          "fonte": "frames/05-elif-nota-etapa03.png",
+          "frames": 496,
+          "duracao_s": 16.533333
+        },
+        {
+          "tipo": "img",
+          "fonte": "frames/05-elif-nota-etapa04.png",
+          "frames": 495,
+          "duracao_s": 16.5
+        },
+        {
+          "tipo": "gif",
+          "fonte": "terminal/05-elif-nota/terminal.gif",
+          "frames": 586,
+          "duracao_s": 19.533333
+        }
+      ]
+    },
+    {
+      "cena": "06-ordem",
+      "tipo": "svg",
+      "corte_master_s": [
+        346.818,
+        382.973
+      ],
+      "audio": "audio/06-ordem.wav",
+      "audio_sha256": "8dcfa51f316aefe0857928ae905ca5a6e1a047f06e6c87f489ff057fb7f53ee6",
+      "audio_duracao_ffprobe_s": 36.155,
+      "video_frames_planejados": 1085,
+      "fps": 30,
+      "video_duracao_planejada_s": 36.166667,
+      "delta_planejado_s": 0.011667,
+      "segmentos": [
+        {
+          "tipo": "img",
+          "fonte": "frames/06-ordem-etapa01.png",
+          "frames": 125,
+          "duracao_s": 4.166667
+        },
+        {
+          "tipo": "img",
+          "fonte": "frames/06-ordem-etapa02.png",
+          "frames": 125,
+          "duracao_s": 4.166667
+        },
+        {
+          "tipo": "img",
+          "fonte": "frames/06-ordem-etapa03.png",
+          "frames": 125,
+          "duracao_s": 4.166667
+        },
+        {
+          "tipo": "img",
+          "fonte": "frames/06-ordem-etapa04.png",
+          "frames": 124,
+          "duracao_s": 4.133333
+        },
+        {
+          "tipo": "gif",
+          "fonte": "terminal/06-ordem/terminal.gif",
+          "frames": 586,
+          "duracao_s": 19.533333
+        }
+      ]
+    },
+    {
+      "cena": "07-indentacao",
+      "tipo": "svg",
+      "corte_master_s": [
+        382.973,
+        447.085
+      ],
+      "audio": "audio/07-indentacao.wav",
+      "audio_sha256": "d91518275c16ecc40dd55b7015f131abff341a9f7411b2b871980f6413aafd32",
+      "audio_duracao_ffprobe_s": 64.112,
+      "video_frames_planejados": 1923,
+      "fps": 30,
+      "video_duracao_planejada_s": 64.1,
+      "delta_planejado_s": 0.012,
+      "segmentos": [
+        {
+          "tipo": "img",
+          "fonte": "frames/07-indentacao-etapa01.png",
+          "frames": 334,
+          "duracao_s": 11.133333
+        },
+        {
+          "tipo": "img",
+          "fonte": "frames/07-indentacao-etapa02.png",
+          "frames": 334,
+          "duracao_s": 11.133333
+        },
+        {
+          "tipo": "img",
+          "fonte": "frames/07-indentacao-etapa03.png",
+          "frames": 334,
+          "duracao_s": 11.133333
+        },
+        {
+          "tipo": "img",
+          "fonte": "frames/07-indentacao-etapa04.png",
+          "frames": 334,
+          "duracao_s": 11.133333
+        },
+        {
+          "tipo": "gif",
+          "fonte": "terminal/07-indentacao/terminal.gif",
+          "frames": 587,
+          "duracao_s": 19.566667
+        }
+      ],
+      "clipe_sha256": "f3af50a5a51e47459c81ff8614d2f061dab71841d112fe3c54155fbcc212fe08",
+      "video_duracao_real_s": 64.1,
+      "audio_duracao_real_s": 64.112,
+      "delta_real_s": 0.012
+    },
+    {
+      "cena": "08-and-or-not",
+      "tipo": "svg",
+      "corte_master_s": [
+        447.085,
+        560.021
+      ],
+      "audio": "audio/08-and-or-not.wav",
+      "audio_sha256": "7090cfe238355ab8c71a8e94bd1e372f3a97176690496be7a3b710c064921fab",
+      "audio_duracao_ffprobe_s": 112.936,
+      "video_frames_planejados": 3388,
+      "fps": 30,
+      "video_duracao_planejada_s": 112.933333,
+      "delta_planejado_s": 0.002667,
+      "segmentos": [
+        {
+          "tipo": "img",
+          "fonte": "frames/08-and-or-not-etapa01.png",
+          "frames": 701,
+          "duracao_s": 23.366667
+        },
+        {
+          "tipo": "img",
+          "fonte": "frames/08-and-or-not-etapa02.png",
+          "frames": 701,
+          "duracao_s": 23.366667
+        },
+        {
+          "tipo": "img",
+          "fonte": "frames/08-and-or-not-etapa03.png",
+          "frames": 700,
+          "duracao_s": 23.333333
+        },
+        {
+          "tipo": "img",
+          "fonte": "frames/08-and-or-not-etapa04.png",
+          "frames": 700,
+          "duracao_s": 23.333333
+        },
+        {
+          "tipo": "gif",
+          "fonte": "terminal/08-and-or-not/terminal.gif",
+          "frames": 586,
+          "duracao_s": 19.533333
+        }
+      ]
+    },
+    {
+      "cena": "09-shell",
+      "tipo": "svg",
+      "corte_master_s": [
+        560.021,
+        625.18
+      ],
+      "audio": "audio/09-shell.wav",
+      "audio_sha256": "f7a3e98c9ff66987f8abc4800c589f63cfafa3e694771634d4097e8cff382c37",
+      "audio_duracao_ffprobe_s": 65.159,
+      "video_frames_planejados": 1955,
+      "fps": 30,
+      "video_duracao_planejada_s": 65.166667,
+      "delta_planejado_s": 0.007667,
+      "segmentos": [
+        {
+          "tipo": "img",
+          "fonte": "frames/09-shell-etapa01.png",
+          "frames": 347,
+          "duracao_s": 11.566667
+        },
+        {
+          "tipo": "img",
+          "fonte": "frames/09-shell-etapa02.png",
+          "frames": 347,
+          "duracao_s": 11.566667
+        },
+        {
+          "tipo": "img",
+          "fonte": "frames/09-shell-etapa03.png",
+          "frames": 347,
+          "duracao_s": 11.566667
+        },
+        {
+          "tipo": "img",
+          "fonte": "frames/09-shell-etapa04.png",
+          "frames": 347,
+          "duracao_s": 11.566667
+        },
+        {
+          "tipo": "gif",
+          "fonte": "terminal/09-shell/terminal.gif",
+          "frames": 567,
+          "duracao_s": 18.9
+        }
+      ]
+    },
+    {
+      "cena": "10-bilheteria",
+      "tipo": "svg",
+      "corte_master_s": [
+        625.18,
+        722.887
+      ],
+      "audio": "audio/10-bilheteria.wav",
+      "audio_sha256": "57224c5e4dcc4ac52a53e44b79ea6b04f97715a5825f9b2c55c75792b311c755",
+      "audio_duracao_ffprobe_s": 97.707,
+      "video_frames_planejados": 2931,
+      "fps": 30,
+      "video_duracao_planejada_s": 97.7,
+      "delta_planejado_s": 0.007,
+      "segmentos": [
+        {
+          "tipo": "img",
+          "fonte": "frames/10-bilheteria-etapa01.png",
+          "frames": 587,
+          "duracao_s": 19.566667
+        },
+        {
+          "tipo": "img",
+          "fonte": "frames/10-bilheteria-etapa02.png",
+          "frames": 586,
+          "duracao_s": 19.533333
+        },
+        {
+          "tipo": "img",
+          "fonte": "frames/10-bilheteria-etapa03.png",
+          "frames": 586,
+          "duracao_s": 19.533333
+        },
+        {
+          "tipo": "img",
+          "fonte": "frames/10-bilheteria-etapa04.png",
+          "frames": 586,
+          "duracao_s": 19.533333
+        },
+        {
+          "tipo": "gif",
+          "fonte": "terminal/10-bilheteria/terminal.gif",
+          "frames": 586,
+          "duracao_s": 19.533333
+        }
+      ]
+    },
+    {
+      "cena": "11-exercicio",
+      "tipo": "terminal",
+      "corte_master_s": [
+        722.887,
+        829.048
+      ],
+      "audio": "audio/11-exercicio.wav",
+      "audio_sha256": "2ed3c7ce2d4ec224639189f989b520cce24007d325b2b654761b8fa7ceaca4fa",
+      "audio_duracao_ffprobe_s": 106.161,
+      "video_frames_planejados": 3185,
+      "fps": 30,
+      "video_duracao_planejada_s": 106.166667,
+      "delta_planejado_s": 0.005667,
+      "segmentos": [
+        {
+          "tipo": "img",
+          "fonte": "frames/11-exercicio-codigo.png",
+          "frames": 1276,
+          "duracao_s": 42.533333
+        },
+        {
+          "tipo": "gif",
+          "fonte": "terminal/11-exercicio/terminal.gif",
+          "frames": 634,
+          "duracao_s": 21.133333
+        },
+        {
+          "tipo": "img",
+          "fonte": "frames/11-exercicio-terminal.png",
+          "frames": 1275,
+          "duracao_s": 42.5
+        }
+      ]
+    },
+    {
+      "cena": "12-recapitulacao",
+      "tipo": "svg",
+      "corte_master_s": [
+        829.048,
+        924.12
+      ],
+      "audio": "audio/12-recapitulacao.wav",
+      "audio_sha256": "5b8bc91208f135eb0cb549a18246e99421b04e9e132a5e9f85eedf798ebe24c5",
+      "audio_duracao_ffprobe_s": 94.992,
+      "video_frames_planejados": 2850,
+      "fps": 30,
+      "video_duracao_planejada_s": 95.0,
+      "delta_planejado_s": 0.008,
+      "segmentos": [
+        {
+          "tipo": "img",
+          "fonte": "frames/12-recapitulacao-etapa01.png",
+          "frames": 713,
+          "duracao_s": 23.766667
+        },
+        {
+          "tipo": "img",
+          "fonte": "frames/12-recapitulacao-etapa02.png",
+          "frames": 713,
+          "duracao_s": 23.766667
+        },
+        {
+          "tipo": "img",
+          "fonte": "frames/12-recapitulacao-etapa03.png",
+          "frames": 712,
+          "duracao_s": 23.733333
+        },
+        {
+          "tipo": "img",
+          "fonte": "frames/12-recapitulacao-etapa04.png",
+          "frames": 712,
+          "duracao_s": 23.733333
+        }
+      ]
+    }
+  ],
+  "comando": "python3 scripts/montar_etapa7.py --manifesto",
+  "exit": 0
+}
