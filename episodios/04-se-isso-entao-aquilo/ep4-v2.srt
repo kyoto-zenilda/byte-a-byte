@@ -1,0 +1,911 @@
+1
+00:00:00,000 --> 00:00:05,692
+Oi, gente, bem-vindos, e bom dia para quem está ouvindo o Programação mais IA.
+
+2
+00:00:05,692 --> 00:00:11,310
+Hoje o episódio é só de programação, sem novidade de inteligência artificial,
+
+3
+00:00:11,310 --> 00:00:16,783
+porque a gente vai cuidar de uma das ideias mais importantes para quem está
+
+4
+00:00:16,783 --> 00:00:17,512
+começando.
+
+5
+00:00:17,512 --> 00:00:18,097
+Bom dia.
+
+6
+00:00:18,097 --> 00:00:23,869
+E eu já gostei do tema, porque ele aparece em praticamente todo programa, mesmo
+
+7
+00:00:23,869 --> 00:00:28,034
+nos bem pequenininhos. Hoje a gente vai falar de decisão.
+
+8
+00:00:28,034 --> 00:00:31,893
+Isso mesmo. O título de hoje é se isso, então aquilo.
+
+9
+00:00:31,893 --> 00:00:37,427
+A gente vai entender como um programa escolhe um caminho, usando Python como
+
+10
+00:00:37,427 --> 00:00:42,087
+exemplo principal e fazendo uma visita rápida ao Shell no final.
+
+11
+00:00:42,087 --> 00:00:44,056
+E a promessa é bem prática.
+
+12
+00:00:44,056 --> 00:00:49,744
+No fim do episódio, você vai ter um programinha concreto para testar, mudar os
+
+13
+00:00:49,744 --> 00:00:54,411
+valores e observar o comportamento. Nada de só ouvir e esquecer.
+
+14
+00:00:54,411 --> 00:00:57,328
+Vamos começar com uma cena do dia a dia.
+
+15
+00:00:57,328 --> 00:01:00,974
+Imagine que você chega em casa e pensa o seguinte.
+
+16
+00:01:00,974 --> 00:01:06,662
+Se estiver chovendo, eu pego o guarda-chuva. Senão, eu saio só com a camiseta.
+
+17
+00:01:06,662 --> 00:01:11,629
+Essa frase já tem a estrutura inteira de uma decisão em programação.
+
+18
+00:01:11,629 --> 00:01:16,303
+Existe uma condição, que é estar chovendo ou não estar chovendo.
+
+19
+00:01:16,303 --> 00:01:19,882
+Existe um caminho quando a condição é verdadeira.
+
+20
+00:01:19,882 --> 00:01:22,950
+E existe outro caminho quando ela é falsa.
+
+21
+00:01:22,950 --> 00:01:23,756
+Exatamente.
+
+22
+00:01:23,756 --> 00:01:29,327
+O computador não entende o mundo do mesmo jeito que a gente, mas ele é muito
+
+23
+00:01:29,327 --> 00:01:34,311
+bom em testar uma pergunta que só aceita duas respostas. Sim ou não.
+
+24
+00:01:34,311 --> 00:01:35,778
+Verdadeiro ou falso.
+
+25
+00:01:35,778 --> 00:01:38,920
+E esse é o primeiro ponto que vale guardar.
+
+26
+00:01:38,920 --> 00:01:44,182
+Antes de escrever a decisão, a gente precisa transformar a situação numa
+
+27
+00:01:44,182 --> 00:01:47,763
+pergunta clara. Não é será que hoje é um bom dia.
+
+28
+00:01:47,763 --> 00:01:51,344
+É algo como a temperatura passou de trinta graus.
+
+29
+00:01:51,344 --> 00:01:56,889
+Boa. Pergunta vaga gera programa confuso. Pergunta clara gera decisão clara.
+
+30
+00:01:56,889 --> 00:02:02,215
+Em Python, a palavra que abre essa decisão é uma palavrinha em inglês que
+
+31
+00:02:02,215 --> 00:02:03,163
+significa se.
+
+32
+00:02:03,163 --> 00:02:08,917
+A gente não vai ler código símbolo por símbolo aqui no áudio, porque isso cansa
+
+33
+00:02:08,917 --> 00:02:12,850
+o ouvido. Mas dá para imaginar a leitura em português.
+
+34
+00:02:12,850 --> 00:02:18,605
+Se a idade for maior ou igual a dezoito, mostre a mensagem dizendo que a pessoa
+
+35
+00:02:18,605 --> 00:02:23,630
+pode entrar. Senão, mostre a mensagem dizendo que ela ainda não pode.
+
+36
+00:02:23,630 --> 00:02:29,235
+Repare que aí dentro tem três peças. A primeira peça é o dado, que é a idade.
+
+37
+00:02:29,235 --> 00:02:33,747
+A segunda peça é a comparação, que é maior ou igual a dezoito.
+
+38
+00:02:33,747 --> 00:02:38,260
+A terceira peça é a ação, que é mostrar uma mensagem ou outra.
+
+39
+00:02:38,260 --> 00:02:42,495
+E muita gente que está começando mistura essas três peças.
+
+40
+00:02:42,495 --> 00:02:46,438
+A pessoa escreve a mensagem, mas esquece a comparação.
+
+41
+00:02:46,438 --> 00:02:50,746
+Ou escreve a comparação, mas não diz o que acontece depois.
+
+42
+00:02:50,746 --> 00:02:54,908
+Separar as peças na cabeça já resolve metade da confusão.
+
+43
+00:02:54,908 --> 00:02:56,811
+Vamos brincar com valores.
+
+44
+00:02:56,811 --> 00:03:02,083
+Se a idade for vinte, a pergunta idade maior ou igual a dezoito recebe a
+
+45
+00:03:02,083 --> 00:03:03,547
+resposta verdadeiro.
+
+46
+00:03:03,547 --> 00:03:08,672
+Então o programa entra pelo primeiro caminho e mostra que pode entrar.
+
+47
+00:03:08,672 --> 00:03:13,342
+Se a idade for quinze, a mesma pergunta recebe a resposta falso.
+
+48
+00:03:13,342 --> 00:03:18,303
+Aí o programa pula o primeiro caminho e vai para o caminho do senão.
+
+49
+00:03:18,303 --> 00:03:20,491
+Ele mostra que ainda não pode.
+
+50
+00:03:20,491 --> 00:03:23,117
+E se a idade for exatamente dezoito.
+
+51
+00:03:23,117 --> 00:03:28,734
+Aí está um detalhe que merece atenção, porque maior ou igual inclui o próprio
+
+52
+00:03:28,734 --> 00:03:32,527
+dezoito. Então a resposta continua sendo verdadeiro.
+
+53
+00:03:32,527 --> 00:03:36,326
+Esse caso da fronteira é onde mora muita dúvida boa.
+
+54
+00:03:36,326 --> 00:03:42,026
+Sempre que você escrever uma comparação, pergunte o que acontece exatamente no
+
+55
+00:03:42,026 --> 00:03:44,729
+limite. É maior, ou é maior ou igual.
+
+56
+00:03:44,729 --> 00:03:48,309
+A diferença parece pequena, mas muda o resultado.
+
+57
+00:03:48,309 --> 00:03:54,075
+Isso vale para nota de prova, para preço com desconto, para tamanho de arquivo,
+
+58
+00:03:54,075 --> 00:03:54,804
+para tudo.
+
+59
+00:03:54,804 --> 00:04:00,496
+Se o desconto começa em cem reais, uma compra de exatamente cem reais entra ou
+
+60
+00:04:00,496 --> 00:04:05,678
+não entra. O programa faz o que você escreveu, não o que você imaginou.
+
+61
+00:04:05,678 --> 00:04:11,483
+E aqui aparece uma qualidade importante de quem programa. Não é decorar comando.
+
+62
+00:04:11,483 --> 00:04:16,200
+É pensar nos casos de borda antes de apertar o botão de executar.
+
+63
+00:04:16,200 --> 00:04:21,176
+Agora vamos dar um passo adiante. Às vezes dois caminhos não bastam.
+
+64
+00:04:21,176 --> 00:04:24,688
+Imagine um programa que olha a nota de um aluno.
+
+65
+00:04:24,688 --> 00:04:28,713
+Se a nota for maior ou igual a sete, ele está aprovado.
+
+66
+00:04:28,713 --> 00:04:33,323
+Se a nota estiver entre cinco e sete, ele vai para recuperação.
+
+67
+00:04:33,323 --> 00:04:35,225
+Senão, ele está reprovado.
+
+68
+00:04:35,225 --> 00:04:37,340
+Aí a gente tem três caminhos.
+
+69
+00:04:37,340 --> 00:04:42,444
+Em Python, além do se e do senão, existe uma forma de dizer senão, se.
+
+70
+00:04:42,444 --> 00:04:47,549
+É como fazer uma segunda pergunta só para quem não passou na primeira.
+
+71
+00:04:47,549 --> 00:04:53,017
+E a ordem das perguntas importa muito. O programa testa de cima para baixo.
+
+72
+00:04:53,017 --> 00:04:58,485
+Assim que uma condição dá verdadeiro, ele executa aquele caminho e ignora o
+
+73
+00:04:58,485 --> 00:05:00,089
+resto daquela decisão.
+
+74
+00:05:00,089 --> 00:05:02,206
+Vamos testar com a nota oito.
+
+75
+00:05:02,206 --> 00:05:07,170
+A primeira pergunta é se a nota é maior ou igual a sete. Verdadeiro.
+
+76
+00:05:07,170 --> 00:05:11,331
+Então ele mostra aprovado e nem olha as outras perguntas.
+
+77
+00:05:11,331 --> 00:05:14,691
+Com a nota seis, a primeira pergunta dá falso.
+
+78
+00:05:14,691 --> 00:05:20,387
+Aí ele faz a segunda pergunta, se a nota é maior ou igual a cinco. Verdadeiro.
+
+79
+00:05:20,387 --> 00:05:22,213
+Então mostra recuperação.
+
+80
+00:05:22,213 --> 00:05:26,370
+Com a nota quatro, as duas primeiras perguntas dão falso.
+
+81
+00:05:26,370 --> 00:05:29,797
+Aí sobra o senão final, e ele mostra reprovado.
+
+82
+00:05:29,797 --> 00:05:34,465
+Percebe como o programa vai descendo uma escadinha de perguntas.
+
+83
+00:05:34,465 --> 00:05:39,400
+Essa imagem da escadinha ajuda bastante. Cada degrau é uma pergunta.
+
+84
+00:05:39,400 --> 00:05:44,770
+Você só desce para o próximo degrau se a resposta do degrau atual for não.
+
+85
+00:05:44,770 --> 00:05:46,818
+E tem um erro clássico aqui.
+
+86
+00:05:46,818 --> 00:05:52,522
+Se a gente colocar a pergunta mais fraca primeiro, ela pode roubar os casos da
+
+87
+00:05:52,522 --> 00:05:53,985
+pergunta mais forte.
+
+88
+00:05:53,985 --> 00:05:59,470
+Por exemplo, se a primeira pergunta for apenas se a nota é maior ou igual a
+
+89
+00:05:59,470 --> 00:06:04,589
+cinco, uma nota nove já cai ali e nunca chega na pergunta do aprovado.
+
+90
+00:06:04,589 --> 00:06:08,963
+Ou seja, a ordem não é enfeite. A ordem faz parte da lógica.
+
+91
+00:06:08,963 --> 00:06:14,285
+Quando uma decisão com vários caminhos der resultado estranho, a primeira
+
+92
+00:06:14,285 --> 00:06:17,201
+suspeita deve ser a ordem das perguntas.
+
+93
+00:06:17,201 --> 00:06:22,973
+Outro ponto importante é a indentação, que é aquele recuo no começo da linha em
+
+94
+00:06:22,973 --> 00:06:23,485
+Python.
+
+95
+00:06:23,485 --> 00:06:29,184
+No episódio passado a gente falou de erro de indentação como mensagem de erro.
+
+96
+00:06:29,184 --> 00:06:32,983
+Hoje a gente olha pelo outro lado, pelo significado.
+
+97
+00:06:32,983 --> 00:06:36,629
+Boa ligação. Em Python, o recuo não é só estética.
+
+98
+00:06:36,629 --> 00:06:39,982
+Ele diz quais linhas pertencem a cada caminho.
+
+99
+00:06:39,982 --> 00:06:45,523
+As linhas recuadas embaixo do se só executam quando a condição é verdadeira.
+
+100
+00:06:45,523 --> 00:06:51,061
+E as linhas recuadas embaixo do senão só executam quando a condição é falsa.
+
+101
+00:06:51,061 --> 00:06:56,672
+Já uma linha sem recuo, depois da decisão, executa sempre, tenha acontecido o
+
+102
+00:06:56,672 --> 00:06:58,639
+que tiver acontecido antes.
+
+103
+00:06:58,639 --> 00:07:03,593
+Pensa numa receita. Se tiver ovos, bata os ovos e misture a farinha.
+
+104
+00:07:03,593 --> 00:07:07,745
+Essas duas ações pertencem ao se. Depois, acenda o forno.
+
+105
+00:07:07,745 --> 00:07:12,116
+Essa ação está fora da decisão e acontece de qualquer jeito.
+
+106
+00:07:12,116 --> 00:07:17,225
+Quando a gente lê um programa, vale desenhar mentalmente esses blocos.
+
+107
+00:07:17,225 --> 00:07:21,021
+O que está dentro do se. O que está dentro do senão.
+
+108
+00:07:21,021 --> 00:07:23,503
+O que está fora e acontece sempre.
+
+109
+00:07:23,503 --> 00:07:27,085
+Agora vamos complicar um pouquinho, do jeito bom.
+
+110
+00:07:27,085 --> 00:07:31,251
+Às vezes a decisão depende de duas coisas ao mesmo tempo.
+
+111
+00:07:31,251 --> 00:07:37,026
+Por exemplo, a pessoa pode dirigir se tiver dezoito anos ou mais e também tiver
+
+112
+00:07:37,026 --> 00:07:38,781
+carteira de habilitação.
+
+113
+00:07:38,781 --> 00:07:44,568
+Aí aparece a palavra e, que em Python também é escrita em inglês, mas a ideia é
+
+114
+00:07:44,568 --> 00:07:46,106
+a mesma do português.
+
+115
+00:07:46,106 --> 00:07:51,380
+Com o e, as duas condições precisam ser verdadeiras para o resultado ser
+
+116
+00:07:51,380 --> 00:07:52,185
+verdadeiro.
+
+117
+00:07:52,185 --> 00:07:57,287
+Se a pessoa tem vinte anos, mas não tem carteira, o resultado é falso.
+
+118
+00:07:57,287 --> 00:08:02,243
+Se tem carteira, mas tem dezessete anos, o resultado também é falso.
+
+119
+00:08:02,243 --> 00:08:05,158
+Só passa quem cumpre as duas exigências.
+
+120
+00:08:05,158 --> 00:08:10,406
+E existe a palavra ou. Com o ou, basta uma das condições ser verdadeira.
+
+121
+00:08:10,406 --> 00:08:16,091
+Por exemplo, a entrada é gratuita se a pessoa tiver menos de seis anos ou mais
+
+122
+00:08:16,091 --> 00:08:17,914
+de sessenta e cinco anos.
+
+123
+00:08:17,914 --> 00:08:21,851
+Nesse caso, uma criança de quatro anos entra de graça.
+
+124
+00:08:21,851 --> 00:08:25,424
+Uma pessoa de setenta anos também entra de graça.
+
+125
+00:08:25,424 --> 00:08:30,237
+Uma pessoa de trinta anos não cumpre nenhuma das duas, então paga.
+
+126
+00:08:30,237 --> 00:08:34,907
+Resumindo de um jeito simples, o e é exigente, porque pede tudo.
+
+127
+00:08:34,907 --> 00:08:38,921
+O ou é generoso, porque aceita qualquer uma das opções.
+
+128
+00:08:38,921 --> 00:08:41,840
+Guardar essa imagem já ajuda a escolher.
+
+129
+00:08:41,840 --> 00:08:45,195
+E tem ainda a negação, que inverte a resposta.
+
+130
+00:08:45,195 --> 00:08:50,083
+Se a condição é o arquivo existe, a negação é o arquivo não existe.
+
+131
+00:08:50,083 --> 00:08:55,846
+Às vezes escrever pela negação deixa a frase mais natural, e às vezes confunde.
+
+132
+00:08:55,846 --> 00:08:59,785
+Vale testar os dois jeitos e ficar com o mais legível.
+
+133
+00:08:59,785 --> 00:09:04,830
+Legibilidade é uma palavra que a gente vai repetir muito nesta série.
+
+134
+00:09:04,830 --> 00:09:07,975
+Código não é só para o computador executar.
+
+135
+00:09:07,975 --> 00:09:13,752
+Código também é para uma pessoa ler depois, e essa pessoa pode ser você daqui a
+
+136
+00:09:13,752 --> 00:09:14,703
+duas semanas.
+
+137
+00:09:14,703 --> 00:09:20,021
+Agora vamos fazer aquela visita ao Shell, que é o ambiente de comandos do
+
+138
+00:09:20,021 --> 00:09:24,319
+terminal. A boa notícia é que a ideia de decisão é a mesma.
+
+139
+00:09:24,319 --> 00:09:28,035
+O que muda é a roupa, ou seja, a forma de escrever.
+
+140
+00:09:28,035 --> 00:09:32,260
+No Shell, uma pergunta muito comum é se um arquivo existe.
+
+141
+00:09:32,260 --> 00:09:37,578
+Se o arquivo existir, mostre uma mensagem dizendo que ele foi encontrado.
+
+142
+00:09:37,578 --> 00:09:41,512
+Senão, mostre uma mensagem dizendo que ele não existe.
+
+143
+00:09:41,512 --> 00:09:45,605
+Outra pergunta comum no Shell é se um comando deu certo.
+
+144
+00:09:45,605 --> 00:09:48,894
+Se o comando anterior terminou bem, continue.
+
+145
+00:09:48,894 --> 00:09:51,817
+Senão, pare e avise que algo deu errado.
+
+146
+00:09:51,817 --> 00:09:55,042
+Isso mostra uma coisa bonita da programação.
+
+147
+00:09:55,042 --> 00:09:57,754
+As ideias viajam entre as linguagens.
+
+148
+00:09:57,754 --> 00:10:03,324
+Quem entende decisão em Python reconhece a mesma decisão no Shell, mesmo com
+
+149
+00:10:03,324 --> 00:10:04,789
+palavras diferentes.
+
+150
+00:10:04,789 --> 00:10:06,691
+E o contrário também vale.
+
+151
+00:10:06,691 --> 00:10:11,664
+Quando você estiver estudando Shell e vir uma decisão, pode traduzir
+
+152
+00:10:11,664 --> 00:10:14,735
+mentalmente para o se e o senão do Python.
+
+153
+00:10:14,735 --> 00:10:19,635
+A tradução entre linguagens é um exercício poderoso para iniciante.
+
+154
+00:10:19,635 --> 00:10:25,180
+Vamos agora juntar tudo num exemplo um pouco mais completo, ainda falando em
+
+155
+00:10:25,180 --> 00:10:28,026
+português, sem ler símbolo por símbolo.
+
+156
+00:10:28,026 --> 00:10:31,382
+Imagine um programa de bilheteria bem simples.
+
+157
+00:10:31,382 --> 00:10:36,047
+O programa guarda a idade da pessoa numa variável chamada idade.
+
+158
+00:10:36,047 --> 00:10:41,878
+Depois ele decide o preço. Se a idade for menor que seis, o ingresso é gratuito.
+
+159
+00:10:41,878 --> 00:10:47,199
+Senão, se a idade for maior ou igual a sessenta e cinco, o ingresso custa
+
+160
+00:10:47,199 --> 00:10:50,552
+metade. Senão, o ingresso custa o preço cheio.
+
+161
+00:10:50,552 --> 00:10:55,944
+Vamos passar três pessoas por essa bilheteria. A primeira tem quatro anos.
+
+162
+00:10:55,944 --> 00:11:00,098
+A primeira pergunta, idade menor que seis, dá verdadeiro.
+
+163
+00:11:00,098 --> 00:11:03,668
+Ingresso gratuito, e o programa nem olha o resto.
+
+164
+00:11:03,668 --> 00:11:06,156
+A segunda pessoa tem setenta anos.
+
+165
+00:11:06,156 --> 00:11:10,986
+A primeira pergunta dá falso, porque setenta não é menor que seis.
+
+166
+00:11:10,986 --> 00:11:16,473
+A segunda pergunta, idade maior ou igual a sessenta e cinco, dá verdadeiro.
+
+167
+00:11:16,473 --> 00:11:18,010
+Ingresso pela metade.
+
+168
+00:11:18,010 --> 00:11:22,628
+A terceira pessoa tem trinta anos. As duas perguntas dão falso.
+
+169
+00:11:22,628 --> 00:11:24,974
+Cai no senão final. Preço cheio.
+
+170
+00:11:24,974 --> 00:11:30,398
+Três pessoas, três caminhos, e cada caminho foi escolhido por uma pergunta
+
+171
+00:11:30,398 --> 00:11:30,838
+clara.
+
+172
+00:11:30,838 --> 00:11:35,666
+Repare que a gente conseguiu prever o resultado antes de executar.
+
+173
+00:11:35,666 --> 00:11:38,958
+Essa é a habilidade que a gente quer treinar.
+
+174
+00:11:38,958 --> 00:11:44,737
+Ler a decisão, imaginar os valores, prever o caminho, e só depois executar para
+
+175
+00:11:44,737 --> 00:11:45,396
+conferir.
+
+176
+00:11:45,396 --> 00:11:49,329
+Quando a previsão bate com o resultado, você entendeu.
+
+177
+00:11:49,329 --> 00:11:54,210
+Quando não bate, você achou exatamente o ponto que precisa revisar.
+
+178
+00:11:54,210 --> 00:11:58,872
+É um retorno muito mais útil do que só apertar o botão e torcer.
+
+179
+00:11:58,872 --> 00:12:02,887
+Chegou a hora do exercício para testar depois de ouvir.
+
+180
+00:12:02,887 --> 00:12:08,654
+Ele é curto de propósito, porque exercício bom para iniciante é exercício que a
+
+181
+00:12:08,654 --> 00:12:10,187
+pessoa realmente faz.
+
+182
+00:12:10,187 --> 00:12:12,016
+O exercício é o seguinte.
+
+183
+00:12:12,016 --> 00:12:17,504
+Escreva um programinha em Python que guarda uma nota numa variável e mostra
+
+184
+00:12:17,504 --> 00:12:22,993
+aprovado, recuperação ou reprovado, usando as regras que a gente conversou.
+
+185
+00:12:22,993 --> 00:12:28,773
+Aprovado a partir de sete, recuperação a partir de cinco, e reprovado abaixo de
+
+186
+00:12:28,773 --> 00:12:29,212
+cinco.
+
+187
+00:12:29,212 --> 00:12:33,652
+Depois de escrever, teste com quatro valores, um de cada vez.
+
+188
+00:12:33,652 --> 00:12:39,183
+Teste com nove, teste com seis, teste com três, e teste com exatamente sete.
+
+189
+00:12:39,183 --> 00:12:43,986
+Antes de cada execução, diga em voz alta qual caminho você espera.
+
+190
+00:12:43,986 --> 00:12:47,698
+O teste com exatamente sete é o teste da fronteira.
+
+191
+00:12:47,698 --> 00:12:53,230
+Se o resultado não for aprovado, volte na comparação e veja se você escreveu
+
+192
+00:12:53,230 --> 00:12:58,544
+maior ou maior ou igual. Esse é o detalhe que a gente destacou no começo.
+
+193
+00:12:58,544 --> 00:13:03,659
+Se quiser um segundo passo, troque a ordem das perguntas de propósito,
+
+194
+00:13:03,659 --> 00:13:08,481
+colocando a pergunta da recuperação antes da pergunta do aprovado.
+
+195
+00:13:08,481 --> 00:13:12,062
+Execute com a nota nove e observe o que acontece.
+
+196
+00:13:12,062 --> 00:13:14,327
+Depois volte a ordem ao normal.
+
+197
+00:13:14,327 --> 00:13:18,473
+Esse experimento de quebrar de propósito é muito valioso.
+
+198
+00:13:18,473 --> 00:13:24,148
+Você vê com os próprios olhos que a ordem das perguntas faz parte da lógica, e
+
+199
+00:13:24,148 --> 00:13:29,749
+essa lição fica guardada de um jeito que nenhuma explicação sozinha consegue.
+
+200
+00:13:29,749 --> 00:13:35,278
+E se sobrar fôlego, faça a versão da bilheteria, com idade menor que seis de
+
+201
+00:13:35,278 --> 00:13:39,643
+graça e idade maior ou igual a sessenta e cinco pela metade.
+
+202
+00:13:39,643 --> 00:13:45,171
+Teste com quatro, com trinta, com setenta e com exatamente sessenta e cinco.
+
+203
+00:13:45,171 --> 00:13:49,048
+Antes de fechar, vamos recapitular o caminho de hoje.
+
+204
+00:13:49,048 --> 00:13:54,606
+Primeiro, decisão começa com uma pergunta clara, que só aceita verdadeiro ou
+
+205
+00:13:54,606 --> 00:13:55,045
+falso.
+
+206
+00:13:55,045 --> 00:14:00,486
+Segundo, o se escolhe o caminho do verdadeiro, o senão escolhe o caminho do
+
+207
+00:14:00,486 --> 00:14:05,783
+falso, e o senão, se permite vários caminhos numa escadinha de perguntas.
+
+208
+00:14:05,783 --> 00:14:11,391
+Terceiro, a ordem das perguntas importa, e o caso exatamente no limite merece
+
+209
+00:14:11,391 --> 00:14:12,629
+um teste próprio.
+
+210
+00:14:12,629 --> 00:14:18,297
+Quarto, a indentação em Python mostra quais linhas pertencem a cada caminho, e
+
+211
+00:14:18,297 --> 00:14:21,349
+as linhas fora da decisão executam sempre.
+
+212
+00:14:21,349 --> 00:14:27,094
+Quinto, a palavra e exige todas as condições, a palavra ou aceita qualquer uma,
+
+213
+00:14:27,094 --> 00:14:29,349
+e a negação inverte a resposta.
+
+214
+00:14:29,349 --> 00:14:35,110
+E sexto, a mesma ideia de decisão aparece no Shell, por exemplo ao perguntar se
+
+215
+00:14:35,110 --> 00:14:38,392
+um arquivo existe ou se um comando deu certo.
+
+216
+00:14:38,392 --> 00:14:41,528
+A ideia viaja, só a forma de escrever muda.
+
+217
+00:14:41,528 --> 00:14:45,686
+Se você guardar uma frase só deste episódio, guarde esta.
+
+218
+00:14:45,686 --> 00:14:51,375
+Programar uma decisão é transformar uma situação numa pergunta clara e dizer o
+
+219
+00:14:51,375 --> 00:14:53,563
+que acontece em cada resposta.
+
+220
+00:14:53,563 --> 00:14:54,298
+Muito bem.
+
+221
+00:14:54,298 --> 00:14:59,440
+No próximo episódio de programação a gente avança para a próxima ideia
+
+222
+00:14:59,440 --> 00:15:02,598
+fundamental, sem repetir o assunto de hoje.
+
+223
+00:15:02,598 --> 00:15:08,328
+E o episódio de inteligência artificial continua no seu dia próprio, segunda e
+
+224
+00:15:08,328 --> 00:15:08,842
+quinta.
+
+225
+00:15:08,842 --> 00:15:11,105
+Obrigada pela companhia, gente.
+
+226
+00:15:11,105 --> 00:15:16,800
+Faça o exercício da nota, preveja o caminho antes de executar, e repare como o
+
+227
+00:15:16,800 --> 00:15:19,940
+programa deixa de ser uma caixa misteriosa.
+
+228
+00:15:19,940 --> 00:15:24,120
+Um abraço e até o próximo episódio do Programação mais IA.

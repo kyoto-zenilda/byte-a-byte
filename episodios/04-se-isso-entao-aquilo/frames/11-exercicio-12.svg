@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+<rect width="1920" height="1080" fill="#0f172a"/>
+<rect width="1920" height="15" fill="#2dd4bf"/>
+<text x="96" y="120" font-family="sans-serif" font-size="69" font-weight="bold" fill="#f1f5f9">Exercício: a nota</text>
+<text x="96" y="185" font-family="sans-serif" font-size="42" fill="#94a3b8">Erro real, correção real, saída real</text>
+<rect x="135" y="248" width="1650" height="735" rx="24" fill="#020617" stroke="#334155"/>
+<text x="195" y="360" font-family="monospace" font-size="30" fill="#f1f5f9"># ERRO: pergunta fraca primeiro</text>
+<text x="195" y="394" font-family="monospace" font-size="30" fill="#2dd4bf">$ python3 erro_ordem.py 9</text>
+<text x="195" y="428" font-family="monospace" font-size="30" fill="#f1f5f9">    if nota &gt;= 5:</text>
+<text x="195" y="462" font-family="monospace" font-size="30" fill="#f1f5f9">        return &quot;recuperação&quot;</text>
+<text x="195" y="496" font-family="monospace" font-size="30" fill="#f1f5f9">    elif nota &gt;= 7:</text>
+<text x="195" y="530" font-family="monospace" font-size="30" fill="#f1f5f9">        return &quot;aprovado&quot;</text>
+<text x="195" y="564" font-family="monospace" font-size="30" fill="#f1f5f9">nota 9 -&gt; recuperação   &lt;- ERRO: era para aprovar!</text>
+<text x="195" y="598" font-family="monospace" font-size="30" fill="#f1f5f9"># CORREÇÃO: pergunta forte primeiro</text>
+<text x="195" y="632" font-family="monospace" font-size="30" fill="#2dd4bf">$ python3 exercicio_nota.py 9 6 3 7</text>
+<text x="195" y="666" font-family="monospace" font-size="30" fill="#f1f5f9">    if nota &gt;= 7:</text>
+<text x="195" y="700" font-family="monospace" font-size="30" fill="#f1f5f9">        return &quot;aprovado&quot;</text>
+<text x="195" y="734" font-family="monospace" font-size="30" fill="#f1f5f9">    elif nota &gt;= 5:</text>
+<text x="96" y="1015" font-family="sans-serif" font-size="33" fill="#94a3b8">Byte a Byte • Programação + IA  •  Episódio 4</text></svg>

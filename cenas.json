@@ -1,0 +1,330 @@
+{
+  "cenas": [
+    {
+      "caixas": [
+        [
+          "Uma pergunta clara",
+          "verdadeiro ou falso?"
+        ],
+        [
+          "Um caminho",
+          "se a resposta for sim"
+        ],
+        [
+          "Outro caminho",
+          "se a resposta for não"
+        ],
+        [
+          "Você prevê, depois executa",
+          "e confere o resultado"
+        ]
+      ],
+      "id": "01-abertura",
+      "layout": "fluxo",
+      "linhas": [
+        1,
+        4
+      ],
+      "subtitulo": "Como o programa toma decisões",
+      "titulo": "Se isso, então aquilo"
+    },
+    {
+      "caixas": [
+        [
+          "Está chovendo?",
+          "a condição"
+        ],
+        [
+          "Verdadeiro",
+          "pego o guarda-chuva"
+        ],
+        [
+          "Falso",
+          "saio de camiseta"
+        ]
+      ],
+      "id": "02-condicao",
+      "layout": "ramificacao",
+      "linhas": [
+        5,
+        9
+      ],
+      "subtitulo": "Condição: só aceita verdadeiro ou falso",
+      "titulo": "Decisão começa com uma pergunta"
+    },
+    {
+      "caixas": [
+        [
+          "idade >= 18?",
+          "a comparação"
+        ],
+        [
+          "Verdadeiro (idade 20)",
+          "pode entrar"
+        ],
+        [
+          "Falso (idade 15)",
+          "ainda não pode"
+        ]
+      ],
+      "id": "03-if-else-idade",
+      "layout": "ramificacao",
+      "linhas": [
+        10,
+        14
+      ],
+      "subtitulo": "Dado + comparação + ação",
+      "titulo": "if / else com a idade"
+    },
+    {
+      "caixas": [
+        [
+          "idade exatamente 18",
+          "maior OU IGUAL inclui o 18"
+        ],
+        [
+          ">= inclui o limite",
+          "> exclui o limite"
+        ],
+        [
+          "Desconto a partir de R$ 100",
+          "compra de R$ 100 entra?"
+        ],
+        [
+          "O programa faz o que você escreveu",
+          "não o que você imaginou"
+        ]
+      ],
+      "id": "04-fronteira",
+      "layout": "fluxo",
+      "linhas": [
+        15,
+        18
+      ],
+      "subtitulo": "Teste sempre exatamente no limite",
+      "titulo": "O caso da fronteira"
+    },
+    {
+      "caixas": [
+        [
+          "nota >= 7?",
+          "primeira pergunta"
+        ],
+        [
+          "Aprovado",
+          "nota 8 para aqui"
+        ],
+        [
+          "nota >= 5?  Recuperação",
+          "nota 6 desce um degrau"
+        ],
+        [
+          "Senão: reprovado",
+          "nota 4 desce até o fim"
+        ]
+      ],
+      "id": "05-elif-nota",
+      "layout": "ramificacao",
+      "linhas": [
+        19,
+        25
+      ],
+      "subtitulo": "Três caminhos para a nota",
+      "titulo": "elif: a escadinha de perguntas"
+    },
+    {
+      "caixas": [
+        [
+          "Errado: nota >= 5 primeiro",
+          "nota 9 cai em recuperação"
+        ],
+        [
+          "Nunca chega no aprovado",
+          "a pergunta forte ficou depois"
+        ],
+        [
+          "Certo: do mais forte ao mais fraco",
+          ">= 7, depois >= 5, depois senão"
+        ],
+        [
+          "Resultado estranho?",
+          "primeira suspeita: a ordem"
+        ]
+      ],
+      "id": "06-ordem",
+      "layout": "fluxo",
+      "linhas": [
+        26,
+        27
+      ],
+      "subtitulo": "Pergunta fraca primeiro rouba os casos",
+      "titulo": "A ordem faz parte da lógica"
+    },
+    {
+      "caixas": [
+        [
+          "if tem_ovos:",
+          "bloco do se"
+        ],
+        [
+          "    bata os ovos",
+          "só se for verdadeiro"
+        ],
+        [
+          "    misture a farinha",
+          "só se for verdadeiro"
+        ],
+        [
+          "acenda o forno",
+          "fora da decisão: sempre"
+        ]
+      ],
+      "id": "07-indentacao",
+      "layout": "codigo",
+      "linhas": [
+        28,
+        32
+      ],
+      "subtitulo": "O recuo diz a quem a linha pertence",
+      "titulo": "Indentação é significado"
+    },
+    {
+      "caixas": [
+        [
+          "and = exigente",
+          "idade >= 18 E tem carteira"
+        ],
+        [
+          "or = generoso",
+          "idade < 6 OU idade > 65"
+        ],
+        [
+          "not = inverte",
+          "arquivo existe -> não existe"
+        ],
+        [
+          "Escolha o mais legível",
+          "código também é para ler depois"
+        ]
+      ],
+      "id": "08-and-or-not",
+      "layout": "fluxo",
+      "linhas": [
+        33,
+        40
+      ],
+      "subtitulo": "Combinando condições",
+      "titulo": "and, or, not"
+    },
+    {
+      "caixas": [
+        [
+          "if [ -f arquivo ]; then",
+          "o arquivo existe?"
+        ],
+        [
+          "  echo \"encontrado\"",
+          "caminho do verdadeiro"
+        ],
+        [
+          "else",
+          "senão"
+        ],
+        [
+          "  echo \"não existe\"",
+          "caminho do falso"
+        ],
+        [
+          "fi",
+          "fim da decisão"
+        ]
+      ],
+      "id": "09-shell",
+      "layout": "codigo",
+      "linhas": [
+        41,
+        45
+      ],
+      "subtitulo": "A ideia viaja, a roupa muda",
+      "titulo": "A mesma ideia no Shell"
+    },
+    {
+      "caixas": [
+        [
+          "idade < 6?",
+          "primeira pergunta"
+        ],
+        [
+          "Grátis",
+          "4 anos"
+        ],
+        [
+          "idade >= 65?  Metade",
+          "70 anos"
+        ],
+        [
+          "Senão: preço cheio",
+          "30 anos"
+        ]
+      ],
+      "id": "10-bilheteria",
+      "layout": "ramificacao",
+      "linhas": [
+        46,
+        52
+      ],
+      "subtitulo": "Preveja o caminho antes de executar",
+      "titulo": "Bilheteria: juntando tudo"
+    },
+    {
+      "caixas": [],
+      "id": "11-exercicio",
+      "layout": "terminal",
+      "linhas": [
+        53,
+        59
+      ],
+      "subtitulo": "Erro real, correção real, saída real",
+      "titulo": "Exercício: a nota"
+    },
+    {
+      "caixas": [
+        [
+          "1. Pergunta clara",
+          "verdadeiro ou falso"
+        ],
+        [
+          "2. if / elif / else",
+          "a escadinha de perguntas"
+        ],
+        [
+          "3. Ordem e fronteira",
+          "teste exatamente no limite"
+        ],
+        [
+          "4. Indentação",
+          "quem pertence a cada caminho"
+        ],
+        [
+          "5. and / or / not",
+          "exigente, generoso, inverte"
+        ],
+        [
+          "6. A ideia viaja",
+          "Python, Shell, qualquer linguagem"
+        ]
+      ],
+      "id": "12-recapitulacao",
+      "layout": "fluxo",
+      "linhas": [
+        60,
+        69
+      ],
+      "subtitulo": "Seis ideias para guardar",
+      "titulo": "Recapitulando"
+    }
+  ],
+  "episodio": "Episódio 4",
+  "titulo_canal": "Byte a Byte • Programação + IA",
+  "formato": "v2 1920x1080"
+}

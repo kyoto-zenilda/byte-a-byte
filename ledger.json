@@ -1,0 +1,335 @@
+{
+  "episodio": "04-se-isso-entao-aquilo",
+  "titulo": "Se isso, então aquilo: como o programa toma decisões",
+  "status": "em_estoque",
+  "render": {
+    "codec": "libx264",
+    "crf": 18,
+    "preset": "medium",
+    "fps": 10,
+    "audio": "aac 192k 48kHz",
+    "loudnorm_alvo_lufs": -14
+  },
+  "tokens": {
+    "tokens_producao": {
+      "valor": 21000,
+      "tipo": "estimado",
+      "metodo": "estimativa do produtor pelo volume de código/texto gerado na sessão; sem medição da plataforma"
+    },
+    "tokens_curadoria": {
+      "valor": 0,
+      "tipo": "estimado",
+      "metodo": "tema e roteiro vieram prontos no pacote; curadoria 8/7/6 é dos auditores, não do produtor"
+    },
+    "tokens_retrabalho": {
+      "valor": 9000,
+      "tipo": "estimado",
+      "metodo": "retrabalho v2 integral apos reprovacao da v1 1280x720; estimativa pelo volume regerado, sem medicao da plataforma"
+    },
+    "tokens_contexto": {
+      "valor": 7000,
+      "tipo": "estimado",
+      "metodo": "plano v5.3 + roteiro + instruções lidos, estimados por caracteres/4"
+    },
+    "teto_meta_ep4": 31000,
+    "fonte": "estimativa do produtor (sem contador da plataforma acessivel)",
+    "observacao": "portão 2 pede token REAL medido; aqui é estimado — lacuna declarada, não medição"
+  },
+  "tempo_producao_s": 2100,
+  "artefatos": {
+    "ep4-v2.mp4": {
+      "sha256": "46ff984ab50e6ed9d530555ddcd456da86bd978c2a0c3c9d513ab9b534ce8b0e",
+      "bytes": 27118428
+    },
+    "ep4-v2.srt": {
+      "sha256": "71e25eb8ea55aa7dfaa871dee0214f77d9778641089673faeb587f698f2c3b71",
+      "bytes": 21157
+    },
+    "capa.png": {
+      "sha256": "4706744e7a78292a8cf7d0f6090c20e4a1b584cd7699e25ad586b776826afe2b",
+      "bytes": 52558
+    },
+    "exercicio_nota.py": {
+      "sha256": "0477883ada031dcb3485f7241ed9e9d698d2857f0647b64c6c47e5be6bae90b5",
+      "bytes": 758
+    },
+    "erro_ordem.py": {
+      "sha256": "b0178661e1843d053b37ad74453def6ca549a4f94ba205694118a8d6d303a45e",
+      "bytes": 819
+    },
+    "cenas.json": {
+      "sha256": "be2f55f646eb5f0b8892a7cd0af6312fb5cb61d7f680144f9f378025e3d6b16b",
+      "bytes": 6850
+    },
+    "terminal.txt": {
+      "sha256": "0fff7889881cca3efd1b6bd39b4696b766785b42de64cf7d01b1a7662ec61dca",
+      "bytes": 494
+    },
+    "README.md": {
+      "sha256": "38de8ab11de3680a0c32f4060c8d146e58b2df2b29b726042d76d65dd6986773",
+      "bytes": 3029
+    }
+  },
+  "checks": {
+    "ffprobe": {
+      "exit": 0,
+      "duracao_s": 924.12,
+      "resolucao": "1920x1080",
+      "codec_video": "h264",
+      "codec_audio": "aac",
+      "bitrate_audio_kbps": 190
+    },
+    "loudness": {
+      "integrado_lufs": -14.32,
+      "true_peak_dbtp": -0.97,
+      "alvo_lufs": -14
+    },
+    "srt": {
+      "cues": 228,
+      "monotono": true,
+      "ultimo_fim_s": 924.12,
+      "dentro_da_duracao": true
+    },
+    "frames_prova": {
+      "prova-01-abertura.png": {
+        "tempo_s": 1.0,
+        "exit": 0,
+        "bytes": 133246
+      },
+      "prova-02-meio.png": {
+        "tempo_s": 295.7,
+        "exit": 0,
+        "bytes": 229979
+      },
+      "prova-03-terminal.png": {
+        "tempo_s": 813.2,
+        "exit": 0,
+        "bytes": 276846
+      },
+      "prova-04-fim.png": {
+        "tempo_s": 919.1,
+        "exit": 0,
+        "bytes": 299360
+      }
+    },
+    "privacidade": {
+      "ep4-v2.srt": {
+        "sanitizar_exit": 0,
+        "nomes_pessoais": []
+      },
+      "exercicio_nota.py": {
+        "sanitizar_exit": 0,
+        "nomes_pessoais": []
+      },
+      "erro_ordem.py": {
+        "sanitizar_exit": 0,
+        "nomes_pessoais": []
+      },
+      "cenas.json": {
+        "sanitizar_exit": 0,
+        "nomes_pessoais": []
+      },
+      "terminal.txt": {
+        "sanitizar_exit": 0,
+        "nomes_pessoais": []
+      },
+      "README.md": {
+        "sanitizar_exit": 0,
+        "nomes_pessoais": []
+      },
+      "scripts/comum.py": {
+        "sanitizar_exit": 0,
+        "nomes_pessoais": []
+      },
+      "scripts/gerar_cenas.py": {
+        "sanitizar_exit": 0,
+        "nomes_pessoais": []
+      },
+      "scripts/gerar_legendas.py": {
+        "sanitizar_exit": 0,
+        "nomes_pessoais": []
+      },
+      "scripts/renderizar.py": {
+        "sanitizar_exit": 0,
+        "nomes_pessoais": []
+      },
+      "scripts/validar.py": {
+        "sanitizar_exit": 0,
+        "nomes_pessoais": []
+      }
+    }
+  },
+  "observacoes": [
+    "Legendas sincronizadas por proporção de caracteres; não é alinhamento forçado.",
+    "As vozes do áudio se apresentam com nomes próprios (roteiro sem nome nos artefatos novos; áudio não alterado).",
+    "Portões 3 (repo+backup) e 5 (decisões) estão fora do produtor."
+  ],
+  "canal": "Byte a Byte",
+  "serie": "Programação + IA",
+  "formato": "v2 1920x1080",
+  "versao_anterior": "semana0-ep4/ 1280x720 REPROVADA em 2026-12-23 21:34 -03; mantida sem apagar",
+  "cobertura_testes_scripts": {
+    "pct": 97.0,
+    "meta_pct": 90,
+    "metodo": "trace (stdlib) sobre scripts/ + exercicio/erro",
+    "testes": "20 testes OK exit 0; cobertura 97% coverage.py venv isolada (cobertura.txt)"
+  },
+  "sincronia": {
+    "metodo": "proporcao de caracteres das falas sobre duracao real",
+    "prova": "cues monotonicos, ultimo fim = duracao, marcos de cena por linhas do roteiro conferidos nos frames de prova",
+    "limitacao": "sem alinhamento forcado; dessincronia fina >0,5s nao provada"
+  },
+  "arquivos": [
+    "README.md",
+    "capa.png",
+    "cenas.json",
+    "cobertura.txt",
+    "concat.txt",
+    "ep4-v2.mp4",
+    "ep4-v2.srt",
+    "erro_ordem.py",
+    "exercicio_nota.py",
+    "frames/01-abertura-01.png",
+    "frames/01-abertura-01.svg",
+    "frames/01-abertura-02.png",
+    "frames/01-abertura-02.svg",
+    "frames/01-abertura-03.png",
+    "frames/01-abertura-03.svg",
+    "frames/01-abertura-04.png",
+    "frames/01-abertura-04.svg",
+    "frames/02-condicao-01.png",
+    "frames/02-condicao-01.svg",
+    "frames/02-condicao-02.png",
+    "frames/02-condicao-02.svg",
+    "frames/02-condicao-03.png",
+    "frames/02-condicao-03.svg",
+    "frames/03-if-else-idade-01.png",
+    "frames/03-if-else-idade-01.svg",
+    "frames/03-if-else-idade-02.png",
+    "frames/03-if-else-idade-02.svg",
+    "frames/03-if-else-idade-03.png",
+    "frames/03-if-else-idade-03.svg",
+    "frames/04-fronteira-01.png",
+    "frames/04-fronteira-01.svg",
+    "frames/04-fronteira-02.png",
+    "frames/04-fronteira-02.svg",
+    "frames/04-fronteira-03.png",
+    "frames/04-fronteira-03.svg",
+    "frames/04-fronteira-04.png",
+    "frames/04-fronteira-04.svg",
+    "frames/05-elif-nota-01.png",
+    "frames/05-elif-nota-01.svg",
+    "frames/05-elif-nota-02.png",
+    "frames/05-elif-nota-02.svg",
+    "frames/05-elif-nota-03.png",
+    "frames/05-elif-nota-03.svg",
+    "frames/05-elif-nota-04.png",
+    "frames/05-elif-nota-04.svg",
+    "frames/06-ordem-01.png",
+    "frames/06-ordem-01.svg",
+    "frames/06-ordem-02.png",
+    "frames/06-ordem-02.svg",
+    "frames/06-ordem-03.png",
+    "frames/06-ordem-03.svg",
+    "frames/06-ordem-04.png",
+    "frames/06-ordem-04.svg",
+    "frames/07-indentacao-01.png",
+    "frames/07-indentacao-01.svg",
+    "frames/07-indentacao-02.png",
+    "frames/07-indentacao-02.svg",
+    "frames/07-indentacao-03.png",
+    "frames/07-indentacao-03.svg",
+    "frames/07-indentacao-04.png",
+    "frames/07-indentacao-04.svg",
+    "frames/08-and-or-not-01.png",
+    "frames/08-and-or-not-01.svg",
+    "frames/08-and-or-not-02.png",
+    "frames/08-and-or-not-02.svg",
+    "frames/08-and-or-not-03.png",
+    "frames/08-and-or-not-03.svg",
+    "frames/08-and-or-not-04.png",
+    "frames/08-and-or-not-04.svg",
+    "frames/09-shell-01.png",
+    "frames/09-shell-01.svg",
+    "frames/09-shell-02.png",
+    "frames/09-shell-02.svg",
+    "frames/09-shell-03.png",
+    "frames/09-shell-03.svg",
+    "frames/09-shell-04.png",
+    "frames/09-shell-04.svg",
+    "frames/09-shell-05.png",
+    "frames/09-shell-05.svg",
+    "frames/10-bilheteria-01.png",
+    "frames/10-bilheteria-01.svg",
+    "frames/10-bilheteria-02.png",
+    "frames/10-bilheteria-02.svg",
+    "frames/10-bilheteria-03.png",
+    "frames/10-bilheteria-03.svg",
+    "frames/10-bilheteria-04.png",
+    "frames/10-bilheteria-04.svg",
+    "frames/11-exercicio-01.png",
+    "frames/11-exercicio-01.svg",
+    "frames/11-exercicio-02.png",
+    "frames/11-exercicio-02.svg",
+    "frames/11-exercicio-03.png",
+    "frames/11-exercicio-03.svg",
+    "frames/11-exercicio-04.png",
+    "frames/11-exercicio-04.svg",
+    "frames/11-exercicio-05.png",
+    "frames/11-exercicio-05.svg",
+    "frames/11-exercicio-06.png",
+    "frames/11-exercicio-06.svg",
+    "frames/11-exercicio-07.png",
+    "frames/11-exercicio-07.svg",
+    "frames/11-exercicio-08.png",
+    "frames/11-exercicio-08.svg",
+    "frames/11-exercicio-09.png",
+    "frames/11-exercicio-09.svg",
+    "frames/11-exercicio-10.png",
+    "frames/11-exercicio-10.svg",
+    "frames/11-exercicio-11.png",
+    "frames/11-exercicio-11.svg",
+    "frames/11-exercicio-12.png",
+    "frames/11-exercicio-12.svg",
+    "frames/11-exercicio-13.png",
+    "frames/11-exercicio-13.svg",
+    "frames/11-exercicio-14.png",
+    "frames/11-exercicio-14.svg",
+    "frames/11-exercicio-15.png",
+    "frames/11-exercicio-15.svg",
+    "frames/11-exercicio-16.png",
+    "frames/11-exercicio-16.svg",
+    "frames/11-exercicio-17.png",
+    "frames/11-exercicio-17.svg",
+    "frames/11-exercicio-18.png",
+    "frames/11-exercicio-18.svg",
+    "frames/11-exercicio-19.png",
+    "frames/11-exercicio-19.svg",
+    "frames/12-recapitulacao-01.png",
+    "frames/12-recapitulacao-01.svg",
+    "frames/12-recapitulacao-02.png",
+    "frames/12-recapitulacao-02.svg",
+    "frames/12-recapitulacao-03.png",
+    "frames/12-recapitulacao-03.svg",
+    "frames/12-recapitulacao-04.png",
+    "frames/12-recapitulacao-04.svg",
+    "frames/12-recapitulacao-05.png",
+    "frames/12-recapitulacao-05.svg",
+    "frames/12-recapitulacao-06.png",
+    "frames/12-recapitulacao-06.svg",
+    "ledger.json",
+    "manifesto.json",
+    "provas/prova-01-abertura.png",
+    "provas/prova-02-meio.png",
+    "provas/prova-03-terminal.png",
+    "provas/prova-04-fim.png",
+    "scripts/comum.py",
+    "scripts/gerar_cenas.py",
+    "scripts/gerar_legendas.py",
+    "scripts/renderizar.py",
+    "scripts/validar.py",
+    "terminal.txt",
+    "tests/test_mains.py",
+    "tests/test_pipeline.py"
+  ]
+}
