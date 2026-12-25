@@ -1,0 +1,89 @@
+{
+  "status": "pronto",
+  "ps1": "aluno@byteabyte:~$ ",
+  "sanitizado": true,
+  "fonte_template_svg": "DejaVu Sans",
+  "fontes": {
+    "Inter": {
+      "solicitada": "Inter",
+      "efetiva": "Noto Sans",
+      "arquivo": "/usr/share/fonts/truetype/noto/NotoSans-Regular.ttf",
+      "fallback": true
+    },
+    "JetBrains Mono": {
+      "solicitada": "JetBrains Mono",
+      "efetiva": "Noto Sans",
+      "arquivo": "/usr/share/fonts/truetype/noto/NotoSans-Regular.ttf",
+      "fallback": true
+    },
+    "DejaVu Sans": {
+      "solicitada": "DejaVu Sans",
+      "efetiva": "DejaVu Sans",
+      "arquivo": "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
+      "fallback": false
+    },
+    "monospace": {
+      "solicitada": "monospace",
+      "efetiva": "DejaVu Sans Mono",
+      "arquivo": "/usr/share/fonts/truetype/dejavu/DejaVuSansMono.ttf",
+      "fallback": true
+    }
+  },
+  "fonte_efetiva_svg": {
+    "solicitada": "DejaVu Sans",
+    "efetiva": "DejaVu Sans",
+    "arquivo": "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
+    "fallback": false
+  },
+  "ferramentas": {
+    "python3": {
+      "presente": true,
+      "caminho": "/usr/bin/python3",
+      "versao": "Python 3.12.3",
+      "sha256": "e50d468e8b0adfb05733f5b87b3cff34829c4a8c1aea50c865aa8bdfe4bb150f"
+    },
+    "ffmpeg": {
+      "presente": true,
+      "caminho": "/usr/bin/ffmpeg",
+      "versao": "ffmpeg version 9.1 Copyright (c) 2000-2026 the FFmpeg developers",
+      "sha256": "c325dbebec721ce841c78d6b906e84a30864666f9ba97944e7b986d98c8792a7"
+    },
+    "ffprobe": {
+      "presente": true,
+      "caminho": "/usr/bin/ffprobe",
+      "versao": "ffprobe version 9.1 Copyright (c) 2007-2026 the FFmpeg developers",
+      "sha256": "142d8f2afab1f0827b0781846c2708331a4317246875d781528584a78307d060"
+    },
+    "rsvg-convert": {
+      "presente": false,
+      "caminho": null,
+      "versao": null,
+      "sha256": null
+    },
+    "agg": {
+      "presente": true,
+      "caminho": "motor/bin/agg",
+      "versao": "agg 1.5.0",
+      "sha256": "59673469d625df6f55c72159c84ffbb7af1348ac379d0e79db43f4b80fb986a3"
+    },
+    "nl": {
+      "presente": true,
+      "caminho": "/usr/bin/nl",
+      "versao": "nl (GNU coreutils) 9.4",
+      "sha256": "14f7165df986194d9465a0cc042b06bc5a288a0679b24bd4dbe34738378218b3"
+    },
+    "bat": {
+      "presente": false,
+      "caminho": null,
+      "versao": null,
+      "sha256": null
+    }
+  },
+  "faltantes": [
+    "rsvg-convert",
+    "bat"
+  ],
+  "equivalentes_declarados": {
+    "rsvg-convert": "cairosvg 2.9.1 (venv isolada)"
+  }
+}

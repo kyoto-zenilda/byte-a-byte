@@ -1,0 +1,22 @@
+{
+  "cache": {
+    "cena_01": "hit",
+    "cena_02": "hit"
+  },
+  "loudnorm": "uma vez no final: loudnorm=I=-14:TP=-1.5:LRA=11",
+  "srt_offset_acumulado_s": {
+    "cena_01": 0.0,
+    "cena_02": 17.512
+  },
+  "cena_01": {
+    "duracao_audio_s": 17.512,
+    "duracao_video_s": 17.533,
+    "diferenca_s": 0.021
+  },
+  "cena_02": {
+    "duracao_audio_s": 26.629,
+    "duracao_video_s": 26.633,
+    "diferenca_s": 0.004
+  },
+  "teste_sync_s": 44.243
+}
